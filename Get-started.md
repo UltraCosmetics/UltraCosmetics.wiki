@@ -9,8 +9,8 @@ If you try to run with Java 6, it'll give an error similar to that:
 
 It is compiled also with Spigot 1.8.8
 
-# CraftBukkit or Bukkit won't work!
-# Spigot 1.8.8 is required, other Spigot versions won't work!
+## CraftBukkit or Bukkit won't work!
+## Spigot 1.8.8 is required, other Spigot versions won't work!
 
 It doesn't require any plugins by default and can run flawlessly without any.
 But some features require some.
