@@ -1,6 +1,6 @@
 It surely means you do not have the required version.
 
-This require Spigot 1.8.8 (exactly this version), can be downloaded on http://tcpr.ca/spigot
+This require Spigot 1.8.8 (exactly this version)
 
 and Java 7!
 
