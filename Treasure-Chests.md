@@ -73,6 +73,10 @@ About the rest, here is a diagram:
 You choose the block like this: <id>:<data>
 without the <>'s of course.
 
+# Permission giving
+
+The plugin gives permission with a command. This command can be customized in the bottom of Treasure Chests
+
 # FAQ
 
 Q: Can you do like Mineplex?
@@ -80,3 +84,12 @@ A: No, but you can use the command which teleports the player to coords and open
 
 Q: Can I add custom loots?
 A: Not yet, but it's planned. I didn't have time to add them to 2.0 but should come really soon.
+
+Q: Permission is not given?
+A: You need to configure the permission as explained just above!
+
+Q: I get a Nothing item.
+A: It means you have already permission to everything and that Money Loot and Ammo loots are disabled.
+
+Q: I get only money and/or ammo.
+A: Same as above but Money loot and/or ammo loots are enabled.
