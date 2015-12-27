@@ -16,13 +16,13 @@ It doesn't require any plugins by default and can run flawlessly without any.
 But some features require some.
 Here are the optional dependencies.
 
-Vault (with an economy plugin):
+* Vault (with an economy plugin):
   - Money Loot of Treasure Chests.
   - Ammo System.
-NoteBlockAPI:
+* NoteBlockAPI:
   - Nyan Sheep
   - Disco Ball
-Lib's Disguises (with ProtocolLib):
+* Lib's Disguises (with ProtocolLib):
   - Morphs
 
 How to install?
