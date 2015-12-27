@@ -1,0 +1,1 @@
+As said on main page, if you want to enable the morphs, install ProtocolLib and Lib's Disguises!
