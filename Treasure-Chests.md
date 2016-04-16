@@ -92,4 +92,4 @@ Q: I get a Nothing item.
 A: It means you have already permission to everything and that Money Loot and Ammo loots are disabled.
 
 Q: I get only money and/or ammo.
-A: Same as above but Money loot and/or ammo loots are enabled.
+A: Same as above but Money loot and/or ammo loots are enabled. Can also happen when Vault is still on server, but it wasn't planned to be like that, it shouldn't give money at all if money loot is enabled and it should give the Nothing Item. But if you're getting only money, it means you have everything.
