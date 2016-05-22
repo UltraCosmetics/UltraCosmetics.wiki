@@ -1,4 +1,4 @@
-## Q: The plugin doesn't load, it's red.
+## Q: Penis?
   A: There is a page for it, you surely do not have right Spigot/Java version.
 
 ## Q: What are the permissions?
