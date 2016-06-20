@@ -7,10 +7,10 @@ So, Java 7 and 8 will work but Java 6 not.
 If you try to run with Java 6, it'll give an error similar to that:
 'Unsupported major.minor version 51.0'
 
-It is compiled also with Spigot 1.8.8
+It is compiled also with Spigot 1.8.8, 1.9.2, 1.9.4 and 1.10
 
 ## CraftBukkit or Bukkit should work, if it doesn't, contact me.
-## Spigot 1.8.8 is required, other Spigot versions won't work!
+## Spigot 1.8.8+ is required, other Spigot versions won't work!
 
 It doesn't require any plugins by default and can run flawlessly without any.
 But some features require some, if you try to enable those features without the plugins needed for these, UltraCosmetics will simply disable the features.
