@@ -1,6 +1,6 @@
 As said on main page, if you want to enable the morphs, install ProtocolLib and Lib's Disguises!
 
-Here are the versions to download depending on your Spigot version.
+Here are the versions to download depending on your SPigot version.
 
 Plugin pages:
 Lib's Disguises: https://www.spigotmc.org/resources/libs-disguises.81/
