@@ -1,0 +1,12 @@
+A list of some servers using UltraCosmetics.
+You can edit page if your server is using it.
+Please only add if you're using it.
+
+Pattern:
+IP (Version)
+
+e.g.:
+mc.myserver.com (1.9.4)
+
+Servers:
+
