@@ -9,4 +9,5 @@ e.g.:
 mc.myserver.com (1.9.4)
 
 Servers:
+play.azerianmc.net
 
