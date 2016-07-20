@@ -11,5 +11,5 @@ mc.myserver.com (1.9.4)
 Servers:
 - play.azerianmc.net
 - play.zyrexmc.com
-- play.projectpork.net
+- play.projectpork.net (1.8)
 
