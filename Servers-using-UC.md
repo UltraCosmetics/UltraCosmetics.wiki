@@ -13,4 +13,5 @@ Servers:
 - play.zyrexmc.com
 - play.projectpork.net (1.8.9)
 - buildcreek.com (1.10)
+- playmc.farcraft-network.net (1.10.x)
 
