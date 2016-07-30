@@ -7,7 +7,7 @@ Lib's Disguises: https://www.spigotmc.org/resources/libs-disguises.81/
 Protocol Lib: https://www.spigotmc.org/resources/protocollib.1997/
 
 ## 1.10
-- ProtocolLib: http://ci.dmulloy2.net/job/ProtocolLib/293/artifact/modules/ProtocolLib/target/ProtocolLib.jar
+- ProtocolLib: http://ci.dmulloy2.net/job/ProtocolLib/lastStableBuild/artifact/modules/ProtocolLib/target/ProtocolLib.jar
 - Lib's Disguises: https://www.spigotmc.org/resources/libs-disguises.81/download?version=96122
 
 ## 1.9.x
