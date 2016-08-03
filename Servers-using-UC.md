@@ -14,4 +14,5 @@ Servers:
 - play.projectpork.net (1.8.9)
 - buildcreek.com (1.10)
 - playmc.farcraft-network.net (1.10.x)
+- mc.feathernet.ca (1.9-1.10)
 
