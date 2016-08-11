@@ -9,6 +9,7 @@ e.g.:
 mc.myserver.com (1.9.4)
 
 Servers:
+- terraterma.site (Latest V)
 - play.azerianmc.net
 - play.zyrexmc.com
 - play.projectpork.net (1.8.9)
