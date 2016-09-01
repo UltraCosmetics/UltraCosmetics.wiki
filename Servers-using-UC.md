@@ -18,3 +18,4 @@ Servers:
 - mc.feathernet.ca (1.9-1.10)
 - matte.noip.me (1.10.2)
 - mc.aminearserver.es (1.8.x)
+- Peirbox.g-s.nu (1.8.9-1.10)
