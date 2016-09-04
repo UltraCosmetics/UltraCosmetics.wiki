@@ -3,8 +3,8 @@ As said on main page, if you want to enable the morphs, install ProtocolLib and 
 Here are the versions to download depending on your Spigot version.
 
 Plugin pages:
-Lib's Disguises: https://www.spigotmc.org/resources/libs-disguises.81/
-Protocol Lib: https://www.spigotmc.org/resources/protocollib.1997/
+- Lib's Disguises: https://www.spigotmc.org/resources/libs-disguises.81/
+- Protocol Lib: https://www.spigotmc.org/resources/protocollib.1997/
 
 ## 1.10
 - ProtocolLib: http://ci.dmulloy2.net/job/ProtocolLib/lastStableBuild/artifact/modules/ProtocolLib/target/ProtocolLib.jar
