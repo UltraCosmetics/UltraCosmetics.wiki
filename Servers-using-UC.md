@@ -9,6 +9,8 @@ e.g.:
 mc.myserver.com (1.9.4)
 
 Servers:
+- Triple-Cube.serv.nu
+- Triple-Cube.eu (Latest V)
 - play.thedivinemc.com (Latest V)
 - Mc-Wars.org (Latest V)
 - terraterma.site (Latest V)
