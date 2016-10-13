@@ -24,4 +24,4 @@ Servers:
 - mc.aminearserver.es (1.8.x)
 - Peirbox.g-s.nu (1.8.9-1.10)
 - play.psychedelicpvp.com (1.8.8-1.10.2)
-- play.majnkreft.tk (Latest V)
+- play.majnkreft.tk (1.9 - Latest V)
