@@ -25,3 +25,4 @@ Servers:
 - Peirbox.g-s.nu (1.8.9-1.10)
 - play.psychedelicpvp.com (1.8.8-1.10.2)
 - play.majnkreft.tk (1.9 - Latest V)
+- play.randoms.us (10.10.2)
