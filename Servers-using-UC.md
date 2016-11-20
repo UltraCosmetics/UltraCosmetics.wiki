@@ -9,6 +9,7 @@ e.g.:
 mc.myserver.com (1.9.4)
 
 Servers:
+- kescraft.nitrous.it
 - Triple-Cube.serv.nu
 - Triple-Cube.eu (Latest V)
 - play.thedivinemc.com (Latest V)
