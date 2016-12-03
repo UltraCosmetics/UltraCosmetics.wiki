@@ -1,13 +1,13 @@
-A list of some servers using UltraCosmetics. You can edit page if your server is using it, but please don't if you're not using it.
+A list of some servers using UltraCosmetics. You can edit the page if your server is using it, but please don't if you're not using it.
 
 Pattern: `IP (Version)`  
 e.g.: `mc.myserver.com (1.9.4)`
 
 ### Servers:
-- kescraft.nitrous.it
+- kescraft.nitrous.it (Latest V)
 - Triple-Cube.eu (Latest V)
 - play.thedivinemc.com (Latest V)
-- Mc-Wars.org (Latest V)
+- Mc-Wars.org (1.8 - Latest V)
 - play.azerianmc.net
 - play.zyrexmc.com
 - buildcreek.com (1.10)
