@@ -1,95 +1,85 @@
 # Treasure Chests!
+For people who don't know what Treasure Chests are, it's a system similar to CS:GO cases. You get random things by buying a key and opening a Chest.
 
-Treasure Chests... I receive a lot of questions about them like every day.
+In version 2.0, Treasure Chests can work without the [Ammo System](https://github.com/iSach/UltraCosmetics/wiki/Ammo-System) or [Vault](http://bit.ly/VaultPlugin).
+Below is more information about Treasure Chests, how to use them, and how to customize them.
 
-For people who don't know what Treasure Chests are, it's a system similar to CS:GO cases, you get random things by buying a key and opening a Chest.
+# How Do I Activate Treasure Chests?
+In the configuration file, go to the Treasure Chests section and change `Enabled: false` to `Enabled: true`.  
+You must restart the server for the changes to take effect.
 
-Now in 2.0, they can work without Vault or Ammo System so I receive already less questions every day but
-here are informations about it, how to use them, how to customize them.
-
-# How to activate Treasure Chests?
-
-Simply go in config, search for Treasure Chests and turn them on by changing
-'Enabled: false'
-to
-'Enabled: true'
-
-Then restart or reload.
-
-# Loots
-First, what are the loots?
+# Loot
+What loot options are available for Treasure Chests?
 - Money
 - Gadget Ammo
-- Gadget
-- Mount
-- Pet
-- Morph
-- Suit
-- Hat
-- Particle Effects.
+- Gadgets
+- Mounts
+- Pets
+- Morphs
+- Suits
+- Hats
+- Particle Effects
 
-You can change in configuration the chance of each loot, if it should broadcast a message or not, for 
-some loots the max that can be gotten etc.
-You can also configure for each cosmetic if it can be found in Treasure Chests or not.
+You can change the chance of each loot, if a message should broadcast or not, and for some loot (e.g. ammo), you can specify a maximum amount can be earned. Under each cosmetic item further down in the configuration, you can choose whether it can be found in Treasure Chests or not (`Can-Be-Found-In-Treasure-Chests`).
 
-Money Loot requires Vault (http://bit.ly/VaultPlugin) and so an economy plugin like economy or Essentials Economy.
-Ammo Loot requires Ammo System, for more infos about Ammo System go look on Ammo System page.
-If you do not have the requirements for one of these loots, they will simply be disabled, but the rest will work.
+Money Loot requires [Vault](http://bit.ly/VaultPlugin) and an economy plugin that supports Vault (such as iConomy or Essentials Economy). Ammo Loot requires the [Ammo System](https://github.com/iSach/UltraCosmetics/wiki/Ammo-System) to be enabled. More info about the Ammo System can be found on the [Ammo System page](https://github.com/iSach/UltraCosmetics/wiki/Ammo-System).  
 
-# Opening a chest
-To open a chest, you can open by clicking on the chest on the main menu or use the command
-/uc treasure <player> <x> <y> <z> <world>
-Which requires permission ultracosmetics.command.treasure
-You need a free area of 5x5 around you.
+If the requirements for one of the loot options isn't followed, it will simply be disabled. The rest will still work.
+
+# Opening a Chest
+To open a chest, you can either click the Treasure Chest item in the main menu, or use the command `/uc treasure <player> <x> <y> <z> <world>` (requires the permission: `ultracosmetics.command.treasure`). In order to open a Treasure Chest, you'll need a free area of 5x5 around you.
 
 # Treasure Keys
-You need a key to open a chest, there are 3 ways to get a key.
-Either opening the key purchase menu:
-  Either in the main menu, or /uc menu buykey
-Either being given one with command /uc give key <amount> [player]
+You'll need a key to open a Treasure Chest. You can get a key by:
+- Opening the key purchase menu (`/uc menu buykey`).
+- Clicking the buy key item in the main menu.
+- Getting a key from the `/uc give` command (`/uc give key <amount> <player>`).
 
-# Customizing Treasure Chests Designs.
+# Customizing Treasure Chest Designs
+You can customize Treasure Chests designs within the configuration file. Schematics aren't supported. At the bottom of the Treasure Chests section, you'll find a design section with templates. You can delete, add, and modify freely!  
 
-You can customize Treasure Chests designs, not with schematics but within the config.
-At the bottom of the Treasure Chests section, you'll find a Design section with the templates.
-You can delete the ones you don't want, add news, modify as you want!
-Example of how it works.
-`  Designs:
-    Classic:
-      center-block: '169:0'
-      around-center: '5:0'
-      third-blocks: '5:1'
-      below-chests: '17:0'
-      barriers: '85:0'
-      chest-type: NORMAL
-      effect: FLAME`
-Here is for example the classic design.
+Here is an example of the designs section in the configuration file.
+```YAML
+Designs:
+  Classic:
+    center-block: '169:0'
+    around-center: '5:0'
+    third-blocks: '5:1'
+    below-chests: '17:0'
+    barriers: '85:0'
+    chest-type: NORMAL
+    effect: FLAME
+```
+- `chest-type` can be `NORMAL` or `ENDER`.
+- `effect` is the particles that are played upon chest spawning. A list of options can be found at: [http://pastebin.com/CVKkufck](http://pastebin.com/CVKkufck).
+- `center-block` is the block in the center of the design that the player stands on.
+- `around-center` are the blocks that are around the `center-block`.
+- `third-blocks` are the blocks around `around-center`.
+- `below-chests` are the blocks below the chests.
+- `barriers` are the walls/fences around the chest area.
 
-Chest Type is NORMAL or ENDER
-Effect is the particles played on Chest spawning. complete list: http://pastebin.com/CVKkufck
+Here is a diagram that shows most of the options.
+![Treasure Chest Diagram](http://puu.sh/m714B/db7700fded.png)
+The format for blocks is: `<id>:<data>` (where id is the [item id](http://minecraft-ids.grahamedgecombe.com/) and data is the item variant (for blocks like wood and wool). The `<>`'s should not be included.
 
-About the rest, here is a diagram:
-![](http://puu.sh/m714B/db7700fded.png)
-You choose the block like this: <id>:<data>
-without the <>'s of course.
-
-# Permission giving
-
-The plugin gives permission with a command. This command can be customized in the bottom of Treasure Chests
+# Giving Permissions
+Permissions are given with a command. By default, it's the command to add permissions with the [PermissionsEx](http://dev.bukkit.org/bukkit-plugins/permissionsex/) plugin. If you use a different plugin, change the command at the bottom of the Treasure Chest section labeled `Permission-Add-Command`.  
+`Permission-Add-Command: pex user %name% add %permission%`
+- `%name%` is the player's username.
+- `%permission%` is the permission being added.
 
 # FAQ
+**Q:** Can you do it like Mineplex?  
+**A:** No, but you can utilize the `/uc treasure <player> <x> <y> <z> <world>` command, which teleports the player to coords and opens a Treasure Chest for them.  
 
-Q: Can you do like Mineplex?
-A: No, but you can use the command which teleports the player to coords and opens a chest there.
+**Q:** Can I add custom loot?  
+**A:** Not yet, but it's planned. It should come really soon.  
 
-Q: Can I add custom loots?
-A: Not yet, but it's planned. I didn't have time to add them to 2.0 but should come really soon.
+**Q:** The permission isn't being given.  
+**A:** You need to configure the permission command as explained above!  
 
-Q: Permission is not given?
-A: You need to configure the permission as explained just above!
+**Q:** I get a "Nothing" item.  
+**A:** It means you already have permission to everything, and that money and ammo loot are disabled.  
 
-Q: I get a Nothing item.
-A: It means you have already permission to everything and that Money Loot and Ammo loots are disabled.
-
-Q: I get only money and/or ammo.
-A: Same as above but Money loot and/or ammo loots are enabled. Can also happen when Vault is still on server, but it wasn't planned to be like that, it shouldn't give money at all if money loot is enabled and it should give the Nothing Item. But if you're getting only money, it means you have everything.
+**Q:** I get only money and/or ammo.  
+**A:** Same as above, but money and/or ammo loots are enabled.
