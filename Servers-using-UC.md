@@ -18,3 +18,4 @@ e.g.: `mc.myserver.com (1.9.4)`
 - play.majnkreft.tk (1.9 - Latest V)
 - play.randoms.us (10.10.2)
 - play.worldofdiamonds.us.to (1.10.x, 1.9.x)
+- play.happymine.nl (1.10.2, 1.11)
