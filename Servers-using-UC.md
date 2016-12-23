@@ -4,6 +4,7 @@ Pattern: `IP (Version)`
 e.g.: `mc.myserver.com (1.9.4)`
 
 ### Servers:
+- dreamlegacymc.com (1.8 - 1.10.2)
 - kescraft.nitrous.it (Latest V)
 - Triple-Cube.eu (Latest V)
 - play.thedivinemc.com (Latest V)
