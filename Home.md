@@ -1,17 +1,13 @@
-Welcome to the UltraCosmetics wiki! :)
+# Welcome to the UltraCosmetics wiki! :)
+Using UltraCosmetics? Want to add more things that are only for your server by editing the source? Want to add something but don't know how? Running into issues with the plugin? This wiki is the place to be to get answers!
 
-You want to use it? You want to add more things but only for your server by editing the source? Or something else and you don't know how? This wiki is there for that!
-
-Here are explained a lot of things to get started with UltraCosmetics like:
-- Install and first config
+## Covered in the wiki
+- Installing and configuring
 - Permissions
-- Customising
-- Translating
-- troubleshooting.
+- Customizing
+- Translations
+- Troubleshooting
 
-I receive a lot of questions every day and it takes me more time than the plugin itself, and I have other projects so a lot of questions like "gadget is disabling directly when equipped", "how to use treasure chests", "plugin doesn't load" etc will be answered here so I don't have to answer them 100 times a day.
+Lots of questions are received daily, many of which are answered in this wiki. Please read this wiki to find answers to questions or problems you may have. There is also an [UltraCosmetics Support Discord Server](https://discord.gg/0125SVBfnBFwl7XOP) you can join (but please try to find the answer to your question here first).
 
-It will also be easier for people to understand how to configure.
-N.B.: A config update is coming soon, the config will be commented and better structured to be easier to read.
-
-So now, you can choose the page about what you want to know and get started with UltraCosmetics!
+All pages in the wiki are listed on the right side.
