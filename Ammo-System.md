@@ -1,16 +1,12 @@
-First, what is Ammo System?
+## What is Ammo System?
+The Ammo System adds limited use of gadgets as "ammo" will be required to use it. Ammo can be bought or found in Treasure Chests.
 
-The Ammo System is a system which adds limited uses to gadgets that players can buy and get in Treasure Chests.
+## Requirements
+The ammo system requires [Vault](http://bit.ly/VaultPlugin) and an economy plugin.
 
-Ammo System requires Vault (and an economy plugin)!
+## How do you get Ammo?
+You can purchase it from gadget menu or use the `/uc give ammo <gadget> <amount> <player>` command.
 
-Vault link: http://bit.ly/VaultPlugin
-
-Ammo can be purchased from gadget menu.
-
-To toggle this, go in config and turn it on by changing Enabled to true then restart.
-
-You can customize for each gadget if it requires ammo, how much ammo costs and how much ammo is received on purchase.
-
-Ammo can also be given with the command: /uc give ammo <gadgettype> <amount> [player]
-
+## How do you enable the Ammo System?
+Go into the config and change `Enabled: false` in the `Ammo-System-For-Gadgets` section to `Enabled: true`.  
+You can also customize how much ammo costs, how much ammo is received on purchase, and if a gadget should require ammo.
