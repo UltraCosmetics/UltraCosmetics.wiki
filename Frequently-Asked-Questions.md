@@ -1,12 +1,9 @@
 ## Q: The plugin doesn't load, it's red. Why?
-  A: There is a page for it, you surely do not have right Spigot/Java version.
+**A:** See the ["Plugin doesn't load or is red](https://github.com/iSach/UltraCosmetics/wiki/Plugin-doesn't-load-or-is-red) page.
 
 ## Q: What are the permissions?
-  A: There is also a page for this, but the link is http://bit.ly/PermsUC
+**A:** The [wiki page](https://github.com/iSach/UltraCosmetics/wiki/Permissions) or http://bit.ly/PermsUC.
 
 ## Q: How can I contact you?
-  A: I prefer the issues page here on GitHub, it's easier for me to provide organized support but I have Skype.
-     Though, I live in GMT+1 and even if it's day time, I might not answer, do, not, spam me or you won't get
-     support at all.
-
-Any other question you think should be here? Tell me!
+**A:** I prefer the issues page here on GitHub, it's easier for me to provide organized support but I have Skype.
+I live in GMT+1 and even if it's day time, I might not answer, so please don't spam me (otherwise you may not get support at all). You can also join the [UltraCosmetics Support Discord Server](https://discord.gg/0125SVBfnBFwl7XOP) to ask questions or get support.
