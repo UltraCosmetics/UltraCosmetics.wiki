@@ -22,3 +22,4 @@ e.g.: `mc.myserver.com (1.9.4)`
 - play.happymine.nl (1.10.x, 1.11)
 - mc.socialdistrict.net (1.10.x - 1.11)
 - mc.faded.cf (1.8.x - 1.11.x)
+- mc.sparkade.net (1.8 - 1.11.x)
