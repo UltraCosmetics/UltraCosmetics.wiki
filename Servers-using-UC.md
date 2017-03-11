@@ -23,3 +23,4 @@ e.g.: `mc.myserver.com (1.9.4)`
 - mc.faded.cf (1.8.x - 1.11.x)
 - mc.sparkade.net (1.8 - 1.11.x)
 - mc.doz-team.net (1.8 - 1.11)
+- wizardry.mcpro.io (1.8-1.11)
