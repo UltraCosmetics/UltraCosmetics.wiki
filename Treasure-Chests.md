@@ -68,7 +68,7 @@ Permissions are given with a command. By default, it's the command to add permis
 - `%name%` is the player's username.
 - `%permission%` is the permission being added.
 
-In [LuckPerms] (https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) the command is 'lp user %nmae% permission set %permission% tru [server] [world]' (last two arguments are not necessary).
+In [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) the command is 'lp user %nmae% permission set %permission% tru [server] [world]' (last two arguments are not necessary).
 
 # FAQ
 **Q:** Can you do it like Mineplex?  
