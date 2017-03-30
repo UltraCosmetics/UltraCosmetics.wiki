@@ -25,4 +25,4 @@ e.g.: `mc.myserver.com (1.9.4)`
 - mc.sparkade.net (1.8 - 1.11.x)
 - mc.doz-team.net (1.8 - 1.11)
 - wizardry.mcpro.io (1.8-1.11)
-- play.thegameplace.net (1.8.x-1.11.X)
+- play.thegameplace.net (1.8.x - 1.11.X)
