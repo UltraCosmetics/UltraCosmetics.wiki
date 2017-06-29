@@ -5,7 +5,7 @@ e.g.: `mc.myserver.com (1.9.4)`
 
 ### Servers:
 - castlenetwork.us (1.12)
-- mc.c00ldude1oo.ml (1.8 - 1.11.2)
+- mc.c00ldude1oo.ml (1.8 - Latest V)
 - nogard.us (1.10.2 - 1.11.2)
 - lioncraftSB.mygs.co (1.8 - 1.11.2)
 - dreamlegacymc.com (1.8 - 1.10.2)
