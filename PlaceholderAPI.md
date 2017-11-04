@@ -1,4 +1,9 @@
-| Placeholder Name        | Description                                                                                          |
+In UltraCosmetics version 2.5, [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) support was added. All of the placeholders that can be used are below, with a description of what they do.  
+To use a placeholder, the syntax is `%ultracosmetics_<placeholder without brackets>%.`  
+*Note: some placeholders require [LibsDisguises](https://www.spigotmc.org/resources/32453/) or [Vault](https://dev.bukkit.org/projects/vault). If required, there will be a note in the placeholder's description.*
+
+## Placeholders
+| Placeholder             | Description                                                                                          |
 |-------------------------|------------------------------------------------------------------------------------------------------|
 | current_gadget          | Gets the name of the player's current gadget.                                                        |
 | current_mount           | Gets the name of the player's current mount.                                                         |
