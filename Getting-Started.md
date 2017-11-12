@@ -9,5 +9,6 @@ To use some features of the plugin, you'll need to install other plugins. If you
 > **[Vault](http://bit.ly/VaultPlugin) (with [an economy plugin](https://github.com/MilkBowl/Vault#supported-plugins)) or [PlayerPoints](https://dev.bukkit.org/projects/playerpoints) is required for:**
   - Money Loot from [Treasure Chests](https://github.com/iSach/UltraCosmetics/wiki/Treasure-Chests).
   - The [Ammo System](https://github.com/iSach/UltraCosmetics/wiki/Ammo-System).  
+  - The money option with [Pet Renaming](https://github.com/iSach/UltraCosmetics/wiki/Pet-Renaming).
 > **[Lib's Disguises and ProtocolLib](https://github.com/iSach/UltraCosmetics/wiki/Morphs) are required for:**
   - [Morphs](https://github.com/iSach/UltraCosmetics/wiki/Morphs)
