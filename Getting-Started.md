@@ -6,7 +6,7 @@ After running UltraCosmetics for the first time, configuration files will be gen
 ## Required Plugins
 To use some features of the plugin, you'll need to install other plugins. If you don't have these plugins, the feature(s) won't be enabled.  
 
-> **[Vault](http://bit.ly/VaultPlugin) (with [an economy plugin](https://github.com/MilkBowl/Vault#supported-plugins)) is required for:**
+> **[Vault](http://bit.ly/VaultPlugin) (with [an economy plugin](https://github.com/MilkBowl/Vault#supported-plugins)) or [PlayerPoints](https://dev.bukkit.org/projects/playerpoints) is required for:**
   - Money Loot from [Treasure Chests](https://github.com/iSach/UltraCosmetics/wiki/Treasure-Chests).
   - The [Ammo System](https://github.com/iSach/UltraCosmetics/wiki/Ammo-System).  
 > **[Lib's Disguises and ProtocolLib](https://github.com/iSach/UltraCosmetics/wiki/Morphs) are required for:**
