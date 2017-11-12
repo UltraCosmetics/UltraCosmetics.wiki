@@ -4,7 +4,7 @@ UltraCosmetics contains a feature that allows players to rename their pet. The n
 # How do you use it?
 To turn on this feature, just change `Enabled: false` to `Enabled: true` in the configuration file.  
 If `Permission-Required` is set to `true`, the permission `ultracosmetics.pets.rename` will be required to rename a pet.  
-If `requires-money` is set to `true`, it'll require the specified `Price` to rename a pet.
+If `requires-money` is set to `true`, it'll require the specified `Price` to rename a pet. See the [economy page](https://github.com/iSach/UltraCosmetics/wiki/Economy) of the wiki for more information about how to select a currency.
 
 ### Configuration snippet:
 ```YAML
