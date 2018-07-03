@@ -4,6 +4,7 @@ Pattern: `IP (Version)`
 e.g.: `mc.myserver.com (1.9.4)`
 
 ### Servers:
+- mc.empiremc.co (1.12.2)
 - play.pixel-pushers.net (Latest)
 - bungeenetwork.my-serv.com (1.12)
 - castlenetwork.us (1.12)
