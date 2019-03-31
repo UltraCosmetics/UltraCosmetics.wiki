@@ -33,3 +33,4 @@ e.g.: `mc.myserver.com (1.9.4)`
 - mc.doz-team.net (1.8 - 1.11)
 - wizardry.mcpro.io (1.8-1.11)
 - play.thegameplace.net (1.11.2 - latest snapshot)
+- pikles.net (1.8.x - 1.13.x)
