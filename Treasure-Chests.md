@@ -75,7 +75,7 @@ In [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissi
 **A:** No, but you can utilize the `/uc treasure <player> <x> <y> <z> <world>` command, which teleports the player to coords and opens a Treasure Chest for them.  
 
 **Q:** Can I add custom loot?  
-**A:** Not yet, but it's planned. It should come really soon.  
+**A:** You can add custom loots that execute a command upon reception.
 
 **Q:** The permission isn't being given.  
 **A:** You need to configure the permission command as explained above!  
