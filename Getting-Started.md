@@ -1,5 +1,5 @@
 ## What is UltraCosmetics?
-UltraCosmetics is a cosmetic plugin that works with Spigot 1.8.x through 1.12.x.  
+UltraCosmetics is a cosmetic plugin that works with Spigot 1.8.x through 1.14.x.  
 
 After running UltraCosmetics for the first time, configuration files will be generated that you can edit. You can find other pages with information and tutorials on this wiki. If you need more help that the wiki doesn't provide, [join the UltraCosmetics Discord Server](https://discord.gg/0125SVBfnBFwl7XOP).
 
