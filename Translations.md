@@ -1,4 +1,3 @@
 ## Translations
 
-No translation available.
-Please feel free to add yours here!
+_**Spanish:**_ [Click here](https://isach.be/files/UC-ES-Translation.zip)
