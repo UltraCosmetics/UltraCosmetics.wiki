@@ -4,6 +4,7 @@ Pattern: `IP (Version)`
 e.g.: `mc.myserver.com (1.9.4)`
 
 ### Servers:
+- play.atownyserver.com (1.16.1)
 - cat-craft.ddns.net (1.13.x)
 - play.thenrk.net (1.7.x - 1.13)
 - mc.empiremc.co (1.12.2)
