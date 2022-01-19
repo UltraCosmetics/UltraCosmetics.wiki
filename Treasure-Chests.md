@@ -42,11 +42,11 @@ Here is an example of the designs section in the configuration file.
 ```YAML
 Designs:
   Classic:
-    center-block: '169:0'
-    around-center: '5:0'
-    third-blocks: '5:1'
-    below-chests: '17:0'
-    barriers: '85:0'
+    center-block: SEA_LANTERN
+    around-center: OAK_PLANKS
+    third-blocks: SPRUCE_PLANKS
+    below-chests: OAK_LOG
+    barriers: OAK_FENCE
     chest-type: NORMAL
     effect: FLAME
 ```
@@ -60,7 +60,6 @@ Designs:
 
 Here is a diagram that shows most of the options.
 ![Treasure Chest Diagram](http://puu.sh/m714B/db7700fded.png)
-The format for blocks is: `<id>:<data>` (where id is the [item id](http://minecraft-ids.grahamedgecombe.com/) and data is the item variant (for blocks like wood and wool). The `<>`'s should not be included.
 
 # Giving Permissions
 Permissions are given with a command. By default, it's the command to add permissions with the [PermissionsEx](http://dev.bukkit.org/bukkit-plugins/permissionsex/) plugin. If you use a different plugin, change the command at the bottom of the Treasure Chest section labeled `Permission-Add-Command`.  
