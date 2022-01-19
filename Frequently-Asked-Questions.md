@@ -1,5 +1,5 @@
 ## Q: The plugin doesn't load, it's red. Why?
-**A:** Ensure you're using the correct version of Spigot (1.8 through 1.14.4) and that there are no errors in the console.
+**A:** Ensure you're using the correct version of Spigot (1.8 through 1.18.x) and that there are no errors in the console.
 
 ## Q: What are the permissions?
 **A:** The [wiki page](https://github.com/iSach/UltraCosmetics/wiki/Permissions) or http://bit.ly/PermsUC.
