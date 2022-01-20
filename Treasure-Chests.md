@@ -63,12 +63,12 @@ Here is a diagram that shows most of the options.
 ![Treasure Chest Diagram](http://puu.sh/m714B/db7700fded.png)
 
 # Giving Permissions
-Permissions are given with a command. By default, it's the command to add permissions with the [PermissionsEx](http://dev.bukkit.org/bukkit-plugins/permissionsex/) plugin. If you use a different plugin, change the command at the bottom of the Treasure Chest section labeled `Permission-Add-Command`.  
-`Permission-Add-Command: pex user %name% add %permission%`
+Permissions are given with a command. By default, it's the command to add permissions with [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/). 
+If you use a different plugin, change the command at the bottom of the Treasure Chest section labeled `Permission-Add-Command`.  
+`Permission-Add-Command: lp user %name% permission set %permission% true [server] [world]` (last two arguments are optional)
 - `%name%` is the player's username.
 - `%permission%` is the permission being added.
 
-In [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) the command is 'lp user %name% permission set %permission% true [server] [world]' (last two arguments are not necessary).
 
 # FAQ
 **Q:** Can you do it like Mineplex?  
