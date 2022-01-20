@@ -1,4 +1,4 @@
-- Permissions for everything can be found at [[http://bit.ly/PermsUC]].
+- Permissions for everything can be found [[https://github.com/iSach/UltraCosmetics/wiki/Permissions][here]].
 - <argument> indicates the argument is required.
 - [argument] indicates the argument is optional.
 |Command|Permission|Description|Usable in Console?| 
