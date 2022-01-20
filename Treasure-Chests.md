@@ -50,6 +50,7 @@ Designs:
     chest-type: NORMAL
     effect: FLAME
 ```
+- Material syntax is the "item ID" from https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
 - `chest-type` can be `NORMAL` or `ENDER`.
 - `effect` is the particles that are played upon chest spawning. A list of options can be found at: [http://pastebin.com/CVKkufck](http://pastebin.com/CVKkufck).
 - `center-block` is the block in the center of the design that the player stands on.
