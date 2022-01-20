@@ -16,7 +16,6 @@
 ***
 **Misc.**  
 [Translations](https://github.com/iSach/UltraCosmetics/wiki/Translations)  
-[Nightly Builds](https://github.com/iSach/UltraCosmetics/wiki/Nightly-Builds)  
 [Servers Using UC](https://github.com/iSach/UltraCosmetics/wiki/Servers-using-UC)
 ***
 [![Version](https://img.shields.io/github/release/iSach/UltraCosmetics/all.svg?colorB=1565C0)](https://github.com/iSach/UltraCosmetics/releases/)   
