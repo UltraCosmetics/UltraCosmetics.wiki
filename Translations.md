@@ -1,3 +1,3 @@
 ## Translations
 
-_**Spanish:**_ [Click here](https://isach.be/files/UC-ES-Translation.zip) (by ProIEZRush)
+- [Finnish](https://pastebin.com/z9eH2G2i) (by Aapo)
