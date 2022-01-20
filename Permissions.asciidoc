@@ -2,23 +2,23 @@
 UltraCosmetics 2.6-DEV-b10 permissions.
 
 
-General permissions, enabled by default.
+_**General permissions, enabled by default.**_
 
   - ultracosmetics.receivechest
 
   - ultracosmetics.openmenu
 
-Bypass permissions
+_**Bypass permissions:**_
 
   - ultracosmetics.bypass.cooldown (Not enabled by default)
 
   - ultracosmetics.bypass.disabledcommands
 
-Treasure Chests:
+_**Treasure Chests:**_
 
   - ultracosmetics.treasurechests.buykey
 
-Commands:
+_**Commands:**_
 
   - ultracosmetics.command.*
 
@@ -36,7 +36,7 @@ Commands:
 
   - ultracosmetics.command.treasure
 
-Gadgets:
+_**Gadgets:**_
 
   - ultracosmetics.gadgets.*
 
@@ -96,7 +96,7 @@ Gadgets:
 
   - ultracosmetics.gadgets.blackhole
 
-Pets:
+_**Pets:**_
 
   - ultracosmetics.pets.*
 
@@ -136,7 +136,7 @@ Pets:
 
   - ultracosmetics.pets.wither
 
-Mounts:
+_**Mounts:**_
 
   - ultracosmetics.mounts.*
 
@@ -170,11 +170,11 @@ Mounts:
 
   - ultracosmetics.mounts.ecologisthorse
 
-Morphs:
+_**Morphs:**_
 
   - ultracosmetics.morphs.*
 
-Hats:
+_**Hats:**_
 
   - ultracosmetics.hats.*
 
@@ -354,7 +354,7 @@ Hats:
 
   - ultracosmetics.hats.z
 
-Particle Effects:
+_**Particle Effects:**_
 
   - ultracosmetics.particleeffects.*
 
@@ -396,7 +396,7 @@ Particle Effects:
 
   - ultracosmetics.particleeffects.firewaves
 
-Suits:
+_**Suits:**_
 
   - ultracosmetics.suits.*
 
@@ -450,7 +450,7 @@ Suits:
 
   - ultracosmetics.suits.frozen.boots
 
-Emotes:
+_**Emotes:**_
 
   - ultracosmetics.emotes.*
 
