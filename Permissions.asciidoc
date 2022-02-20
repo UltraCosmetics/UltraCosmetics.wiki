@@ -108,6 +108,14 @@ _**Pets:**_
 
   - ultracosmetics.pets.mooshroom
 
+  - ultracosmetics.pets.goat
+
+  - ultracosmetics.pets.bee
+
+  - ultracosmetics.pets.panda
+
+  - ultracosmetics.pets.fox
+
   - ultracosmetics.pets.kitty
 
   - ultracosmetics.pets.dog
@@ -135,6 +143,8 @@ _**Pets:**_
   - ultracosmetics.pets.sheep
 
   - ultracosmetics.pets.wither
+
+  - ultracosmetics.pets.silverfish
 
 _**Mounts:**_
 
