@@ -1,5 +1,5 @@
 
-`UltraCosmetics 2.6-DEV-b10 permissions`
+`UltraCosmetics 2.6 permissions`
 
 
 _**General permissions, enabled by default.**_
