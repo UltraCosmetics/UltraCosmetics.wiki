@@ -4,9 +4,9 @@ Pattern: `IP (Version)`
 e.g.: `mc.myserver.com (1.9.4)`
 
 ### Servers:
-- play.universemc.org (1.16)
-- play.atownyserver.com (1.16.1)
-- play.thenrk.net (1.7.x - 1.13)
-- play.happymine.nl (1.10.x, 1.11)
-- nogard.us (1.12-1.15.1)
-- play.thedivinemc.com (Latest V)
+- play.universemc.org (?)
+- play.atownyserver.com (1.18.1)
+- play.thenrk.net (1.7.x - 1.18.x)
+- play.happymine.nl (1.10.x - 1.18.x)
+- nogard.us (1.12-1.18.1)
+- play.thedivinemc.com (1.18.1)
