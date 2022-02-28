@@ -4,7 +4,6 @@ Pattern: `IP (Version)`
 e.g.: `mc.myserver.com (1.9.4)`
 
 ### Servers:
-- play.universemc.org (?)
 - play.atownyserver.com (1.18.1)
 - play.thenrk.net (1.7.x - 1.18.x)
 - play.happymine.nl (1.10.x - 1.18.x)
