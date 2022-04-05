@@ -1,1 +1,1 @@
-lol this is bad
+UltraCosmetics is an **open-source**, **free** Minecraft plugin with **tons** of features.
