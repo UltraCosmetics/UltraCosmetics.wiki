@@ -1,6 +1,6 @@
 **Home**  
 [Welcome](https://github.com/iSach/UltraCosmetics/wiki)  
-[Getting Started](https://github.com/iSach/UltraCosmetics/wiki/Getting-Started)  
+[Quick-start guide](https://github.com/iSach/UltraCosmetics/wiki/Quick-start-guide)  
 [Frequently Asked Questions](https://github.com/iSach/UltraCosmetics/wiki/Frequently-Asked-Questions)
 ***
 **Feature Info**  
