@@ -15,9 +15,18 @@ To use some features of the plugin, you'll need to install other plugins. If you
 ## Setup
 
 After running UltraCosmetics for the first time, configuration files will be generated that you can edit. (Hint: when talking about configs, the key `X.Y` means the configuration option `Y` found in the section `X`.) Here are the most important settings to check out when installing the plugin:
-- First and most importantly, `Treasure-Chests.Permission-Add-Command`. (Ctrl+F for `Permission-Add-Command` if you can't find it.) This command must be set to whatever command you use for giving a permission to a player, where %name% is the username of the player and %permission% is the permission that should be added. A LuckPerms example is provided: `lp user %name% permission set %permission% true`
+- First and **most importantly**, `Treasure-Chests.Permission-Add-Command`. (Ctrl+F for `Permission-Add-Command` if you can't find it.) This command must be set to whatever command you use for giving a permission to a player, where `%name%` is the username of the player and `%permission%` is the permission that should be added. A LuckPerms example is provided: `lp user %name% permission set %permission% true`
+- `Treasure-Chests.Key-Price`: how much it should cost to buy treasure chests through the GUI. Set to -1 to prevent purchasing, meaning they can only be obtained with `/uc give key`
 - `Menu-Item.Enabled`: Set this to true if you want players to receive an unmovable ender chest in their hotbar which they can use to equip gadgets. When this is not enabled, players can still use `/uc menu main` to open the menu, if they have [permission](https://github.com/iSach/UltraCosmetics/wiki/Permissions).
+- `Enabled-Worlds`: a list of worlds where cosmetics (and the menu item) should be enabled. Defaults to `*` which is all worlds.
 
-TODO
+## Testing
+Now that you've configured the plugin (or at least started,) you can test it. (If anything doesn't work, jump down to the troubleshooting section.) The main thing to test is the treasure chests. Set yourself to **standard user permissions**, because treasure chests will only give you money (and won't give you cosmetics) if you're opped or otherwise have all UC permissions.
+
+To test treasure chests, open the GUI with the menu item or `/uc menu main` and click the tripwire hook button at the top. This should let you buy keys. After you've bought a key, click the chest button to open the treasure chest. Once you've finished opening the loot chests, equip and use one of the cosmetics you got from the treasure chest (again, through the GUI or the menu command.)
+
+## Troubleshooting
+
+WIP
 
 If you need more help that the wiki doesn't provide, [join the UltraCosmetics Discord Server](https://discord.gg/UKAnmXC).
