@@ -21,9 +21,11 @@ After running UltraCosmetics for the first time, configuration files will be gen
 - `Enabled-Worlds`: a list of worlds where cosmetics (and the menu item) should be enabled. Defaults to `*` which is all worlds.
 
 ## Testing
-Now that you've configured the plugin (or at least started,) you can test it. (If anything doesn't work, jump down to the troubleshooting section.) The main thing to test is the treasure chests. Set yourself to **standard user permissions**, because treasure chests will only give you money (and won't give you cosmetics) if you're opped or otherwise have all UC permissions.
-
-To test treasure chests, open the GUI with the menu item or `/uc menu main` and click the tripwire hook button at the top. This should let you buy keys. After you've bought a key, click the chest button to open the treasure chest. Once you've finished opening the loot chests, equip and use one of the cosmetics you got from the treasure chest (again, through the GUI or the menu command.)
+Now that you've configured the plugin (or at least started,) you can test it. (If anything doesn't work, jump down to the troubleshooting section.) The main thing to test is the treasure chests.
+1. Set yourself to **standard user permissions**, because treasure chests will only give you money (and won't give you cosmetics) if you're opped or otherwise have all UC permissions.
+2. Open the GUI with the menu item or `/uc menu main` and click the tripwire hook button at the top. This should let you buy keys.
+3. After you've bought a key, click the chest button to open the treasure chest.
+4. Once you've finished opening the loot chests, equip and use one of the cosmetics you got from the treasure chest (again, through the GUI or the menu command.)
 
 ## Troubleshooting
 
