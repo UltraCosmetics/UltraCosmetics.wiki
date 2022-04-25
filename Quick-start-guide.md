@@ -27,6 +27,20 @@ To test treasure chests, open the GUI with the menu item or `/uc menu main` and 
 
 ## Troubleshooting
 
-WIP
+#### Nothing happens when clicking the tripwire hook button
 
-If you need more help that the wiki doesn't provide, [join the UltraCosmetics Discord Server](https://discord.gg/UKAnmXC).
+You need to install Vault + an economy plugin (such as Essentials) OR install PlayerPoints.
+
+#### "Not enough room" when opening a treasure chest
+
+Treasure chests require a certain amount of space for the chests and blocks to be placed. Move to an open area and try again.
+
+#### Cosmetics given by the treasure chest still say "no permission"
+
+Make sure you correctly set `Permission-Add-Command` for your permissions plugin. Permission commands run from the console, so check the console to see if there are any error messages from the command or anything else that could help you figure out the problem.
+
+#### UC says "gadgets not enabled"
+
+This message means gadgets are disabled for your account specifically. Run `/uc gadgets` to re-enable gadgets.
+
+If you're having an issue not covered here or you have other questions, [join the UltraCosmetics Discord Server](https://discord.gg/UKAnmXC).
