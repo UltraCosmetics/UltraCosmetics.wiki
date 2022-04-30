@@ -36,6 +36,16 @@ _**Commands:**_
 
   - ultracosmetics.command.treasure
 
+  - ultracosmetics.command.treasurenotification
+
+  - ultracosmetics.subcommand.migrate
+
+  - ultracosmetics.command.reward
+
+_**Other:**_
+
+  - ultracosmetics.allcosmetics
+
 _**Gadgets:**_
 
   - ultracosmetics.gadgets.*
