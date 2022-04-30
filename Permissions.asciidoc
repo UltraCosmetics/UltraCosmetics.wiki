@@ -1,5 +1,5 @@
 
-`UltraCosmetics 2.6 permissions`
+`UltraCosmetics 2.6.2-DEV-b7 permissions`
 
 
 _**General permissions, enabled by default.**_
@@ -145,6 +145,22 @@ _**Pets:**_
   - ultracosmetics.pets.wither
 
   - ultracosmetics.pets.silverfish
+
+  - ultracosmetics.pets.horse
+
+  - ultracosmetics.pets.blaze
+
+  - ultracosmetics.pets.creeper
+
+  - ultracosmetics.pets.enderman
+
+  - ultracosmetics.pets.skeleton
+
+  - ultracosmetics.pets.zombie
+
+  - ultracosmetics.pets.piglin
+
+  - ultracosmetics.pets.axolotl
 
 _**Mounts:**_
 
