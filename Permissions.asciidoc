@@ -1,7 +1,3 @@
-
-`UltraCosmetics 2.6.2-DEV-b7 permissions`
-
-
 _**General permissions, enabled by default.**_
 
   - ultracosmetics.receivechest
