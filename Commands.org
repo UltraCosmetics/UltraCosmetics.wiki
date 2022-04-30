@@ -10,3 +10,6 @@
 |/uc give key <amount> <player>    or /uc give ammo <gadget> <amount> <player>|ultracosmetics.command.give|Gives the specified amount of treasure keys or gadget ammo to the player.|Yes|
 |/uc toggle <type> <cosmetic> [player]|ultracosmetics.command.toggle|Toggles the cosmetic specified for the player.|Yes|
 |/uc treasure <player> <x> <y> <z> <world>|ultracosmetics.command.treasure|Opens a treasure chest at the specified location for the player.|Yes|
+|/uc treasurenotification |ultracosmetics.command.treasurenotification|Toggles notifications of loot given to other players.|No|
+|/uc migrate <flatfile/sql> |ultracosmetics.subcommand.migrate|Moves player data from flatfile to MySQL and vice versa.|Yes|
+|/uc reward <amount> [player]|ultracosmetics.command.reward|Gives reward(s) as if a treasure chest was used.|Yes|
