@@ -1,20 +1,20 @@
-_**General permissions, enabled by default.**_
+### General permissions, enabled by default.
 
   - ultracosmetics.receivechest
 
   - ultracosmetics.openmenu
 
-_**Bypass permissions:**_
+### Bypass permissions:
 
   - ultracosmetics.bypass.cooldown (Not enabled by default)
 
   - ultracosmetics.bypass.disabledcommands
 
-_**Treasure Chests:**_
+### Treasure Chests:
 
   - ultracosmetics.treasurechests.buykey
 
-_**Commands:**_
+### Commands:
 
   - ultracosmetics.command.*
 
@@ -38,11 +38,11 @@ _**Commands:**_
 
   - ultracosmetics.command.reward
 
-_**Other:**_
+### Other:
 
   - ultracosmetics.allcosmetics
 
-_**Gadgets:**_
+### Gadgets:
 
   - ultracosmetics.gadgets.*
 
@@ -102,7 +102,7 @@ _**Gadgets:**_
 
   - ultracosmetics.gadgets.blackhole
 
-_**Pets:**_
+### Pets:
 
   - ultracosmetics.pets.*
 
@@ -168,7 +168,7 @@ _**Pets:**_
 
   - ultracosmetics.pets.axolotl
 
-_**Mounts:**_
+### Mounts:
 
   - ultracosmetics.mounts.*
 
@@ -202,11 +202,11 @@ _**Mounts:**_
 
   - ultracosmetics.mounts.ecologisthorse
 
-_**Morphs:**_
+### Morphs:
 
   - ultracosmetics.morphs.*
 
-_**Hats:**_
+### Hats:
 
   - ultracosmetics.hats.*
 
@@ -386,7 +386,7 @@ _**Hats:**_
 
   - ultracosmetics.hats.z
 
-_**Particle Effects:**_
+### Particle Effects:
 
   - ultracosmetics.particleeffects.*
 
@@ -428,7 +428,7 @@ _**Particle Effects:**_
 
   - ultracosmetics.particleeffects.firewaves
 
-_**Suits:**_
+### Suits:
 
   - ultracosmetics.suits.*
 
@@ -482,7 +482,7 @@ _**Suits:**_
 
   - ultracosmetics.suits.frozen.boots
 
-_**Emotes:**_
+### Emotes:
 
   - ultracosmetics.emotes.*
 
