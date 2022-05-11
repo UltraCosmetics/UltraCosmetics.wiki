@@ -1,3 +1,11 @@
+- [Q: The plugin doesn't load, it's red. Why?](#q-the-plugin-doesnt-load-its-red-why)
+- [Q: What are the permissions?](#q-what-are-the-permissions)
+- [Q: How can I get help/report bugs/request features?](#q-how-can-i-get-helpreport-bugsrequest-features)
+- [Q: How do I add/remove the ender chest from everyone's hotbars?](#q-how-do-i-addremove-the-ender-chest-from-everyones-hotbars)
+- [Q: I only get money from treasure chests. What's up?](#q-i-only-get-money-from-treasure-chests-whats-up)
+- [Q: How can I make it so players teleport to a specific spot when opening a treasure chest?](#q-how-can-i-make-it-so-players-teleport-to-a-specific-spot-when-opening-a-treasure-chest)
+- [Q: Where is the reload command?](#q-where-is-the-reload-command)
+
 ## Q: The plugin doesn't load, it's red. Why?
 **A:** Ensure you're using a supported version of Spigot (1.8.8, 1.12.2, 1.16.5, 1.17.1, or 1.18.2). Also check that there are no errors in the console. If you can't resolve the errors yourself, please drop into the [Discord server](https://discord.gg/UKAnmXC).
 
