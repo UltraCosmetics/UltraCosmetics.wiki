@@ -12,7 +12,7 @@
 [[Permissions|Permissions]]  
 [[Pet Renaming|Pet-Renaming]]  
 [[PlaceholderAPI|PlaceholderAPI]]  
-[[TreasureChests|Treasure-Chests]]  
+[[Treasure Chests|Treasure-Chests]]  
 [[WorldGuard Integration|WorldGuard-integration]]
 ***
 **Misc.**  
