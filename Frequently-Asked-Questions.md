@@ -19,7 +19,7 @@
 **A:** In `config.yml`, under the `Menu-Item` section, set `Enabled` to `true` (or `false` if you want to disable it), and restart the server. Then you can use `/uc menu main` to open the UltraCosmetics main menu.
 
 ## Q: I only get money from treasure chests. What's up?
-**A:** Users that have permission to use every cosmetic, such as with OP or `*` permission, will not be able to win more cosmetics.
+**A:** Users that have permission to use every cosmetic, such as with OP, `*` permission, or `ultracosmetics.allcosmetics`, will not be able to win more cosmetics.
 
 ## Q: How can I make it so players teleport to a specific spot when opening a treasure chest?
 **A:** Set the config options at the path `TreasureChest.Location` (X, Y, Z, World)
