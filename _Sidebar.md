@@ -1,6 +1,6 @@
 **Home**  
 [Welcome](https://github.com/iSach/UltraCosmetics/wiki)  
-[Quick-start guide](https://github.com/iSach/UltraCosmetics/wiki/Quick-start-guide)  
+[[Quick-start guide|Quick-start-guide]]  
 [Frequently Asked Questions](https://github.com/iSach/UltraCosmetics/wiki/Frequently-Asked-Questions)
 ***
 **Feature Info**  
@@ -13,6 +13,7 @@
 [Pet Renaming](https://github.com/iSach/UltraCosmetics/wiki/Pet-Renaming)  
 [PlaceholderAPI](https://github.com/iSach/UltraCosmetics/wiki/PlaceholderAPI)  
 [TreasureChests](https://github.com/iSach/UltraCosmetics/wiki/Treasure-Chests)
+[WorldGuard Integration](https://github.com/iSach/UltraCosmetics/wiki/WorldGuard-integration)
 ***
 **Misc.**  
 [Translations](https://github.com/iSach/UltraCosmetics/wiki/Translations)  
