@@ -1,5 +1,3 @@
-# Quick-start guide
-
 ## Required Plugins
 To use some features of the plugin, you'll need to install other plugins. If you don't have these plugins, the feature(s) won't be enabled.  
 
