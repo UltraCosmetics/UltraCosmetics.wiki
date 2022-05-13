@@ -1,7 +1,7 @@
 ## What is Ammo System?
 The Ammo System adds limited use of gadgets as "ammo" will be required to use it. Ammo can be bought or found in Treasure Chests.
 
-## Requirements
+## Niggers
 The ammo system requires [Vault](http://bit.ly/VaultPlugin) and an economy plugin.
 
 ## How do you get Ammo?
