@@ -38,6 +38,8 @@
 
   - ultracosmetics.command.reward
 
+  - ultracosmetics.command.reload
+
 ### Other:
 
   - ultracosmetics.allcosmetics
