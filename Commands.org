@@ -13,3 +13,4 @@
 |/uc treasurenotification |ultracosmetics.command.treasurenotification|Toggles notifications of loot given to other players.|No|
 |/uc migrate <flatfile/sql> |ultracosmetics.subcommand.migrate|Moves player data from flatfile to MySQL and vice versa.|Yes|
 |/uc reward <amount> [player]|ultracosmetics.command.reward|Gives reward(s) as if a treasure chest was used.|Yes|
+|/uc reload |ultracosmetics.command.reload|Reloads the messages.yml file ONLY.|Yes|
