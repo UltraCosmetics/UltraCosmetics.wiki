@@ -44,6 +44,8 @@
 
   - ultracosmetics.allcosmetics
 
+  - ultracosmetics.updatenotify
+
 ### Gadgets:
 
   - ultracosmetics.gadgets.*
