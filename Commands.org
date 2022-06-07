@@ -11,7 +11,7 @@
 |/uc toggle <type> <cosmetic> [player]|ultracosmetics.command.toggle|Toggles the cosmetic specified for the player.|Yes|
 |/uc treasure [player] [<x> <y> <z>] [world]|ultracosmetics.command.treasure|Opens a treasure chest at the specified location for the player.|Yes|
 |/uc treasurenotification|ultracosmetics.command.treasurenotification|Toggles notifications of loot given to other players.|No|
-|/uc migrate <flatfile\|sql>|ultracosmetics.subcommand.migrate|Moves player data from flatfile to MySQL and vice versa.|Yes|
+|/uc migrate <flatfile&#124;sql>|ultracosmetics.subcommand.migrate|Moves player data from flatfile to MySQL and vice versa.|Yes|
 |/uc reward <amount> [player]|ultracosmetics.command.reward|Gives reward(s) as if a treasure chest was used.|Yes|
 |/uc reload|ultracosmetics.command.reload|Reloads the messages.yml file ONLY.|Yes|
 |/uc update|ultracosmetics.command.update|Updates UltraCosmetics if an update is available.|Yes|
