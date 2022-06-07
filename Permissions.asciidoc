@@ -18,27 +18,29 @@
 
   - ultracosmetics.command.*
 
-  - ultracosmetics.command.gadgets
+  - ultracosmetics.command.gadgets (default)
 
-  - ultracosmetics.command.selfview
+  - ultracosmetics.command.selfview (default)
 
-  - ultracosmetics.command.menu
+  - ultracosmetics.command.menu (default)
 
   - ultracosmetics.command.give
 
-  - ultracosmetics.command.toggle
+  - ultracosmetics.command.toggle (default for self)
 
-  - ultracosmetics.command.clear
+  - ultracosmetics.command.clear (default for self)
 
   - ultracosmetics.command.treasure
 
-  - ultracosmetics.command.treasurenotification
+  - ultracosmetics.command.treasurenotification (default)
 
   - ultracosmetics.subcommand.migrate
 
   - ultracosmetics.command.reward
 
   - ultracosmetics.command.reload
+
+  - ultracosmetics.command.update
 
 ### Other:
 
