@@ -15,8 +15,8 @@ If you're looking to run UC on a specific MC version, this table will tell you t
 | 1.14 - 1.14.4 | 2.6.1 |
 | 1.15 - 1.15.2 | 2.6.1 |
 | 1.16 - 1.16.3 | 2.5.11 |
-| 1.16.4 - 1.16.5 | **Latest** |
-| 1.17 - 1.17.1 | **Latest** |
+| 1.16.4 - 1.16.5 | 2.7 |
+| 1.17 - 1.17.1 | 2.7 |
 | 1.18 - 1.18.1 | 2.6b |
 | 1.18.2 | **Latest** |
 | **1.19 and up** | **Latest** |
