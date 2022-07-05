@@ -296,6 +296,30 @@
 
   - ultracosmetics.hats.bedrock
 
+  - ultracosmetics.hats.redcrewmate
+
+  - ultracosmetics.hats.bluecrewmate
+
+  - ultracosmetics.hats.greencrewmate
+
+  - ultracosmetics.hats.cyancrewmate
+
+  - ultracosmetics.hats.limecrewmate
+
+  - ultracosmetics.hats.yellowcrewmate
+
+  - ultracosmetics.hats.orangecrewmate
+
+  - ultracosmetics.hats.purplecrewmate
+
+  - ultracosmetics.hats.blackcrewmate
+
+  - ultracosmetics.hats.whitecrewmate
+
+  - ultracosmetics.hats.pinkcrewmate
+
+  - ultracosmetics.hats.browncrewmate
+
   - ultracosmetics.hats.bread
 
   - ultracosmetics.hats.cheese
