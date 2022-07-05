@@ -12,4 +12,4 @@ Lots of questions are received daily, many of which are answered in this wiki. P
 
 All pages in the wiki are listed on the right side.
 
-The Wiki was last updated for UltraCosmetics `2.7-RELEASE`
+The Wiki was last updated for UltraCosmetics `2.8-DEV-b4`
