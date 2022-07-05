@@ -17,7 +17,7 @@ To use a placeholder, the syntax is `%ultracosmetics_<placeholder without bracke
 | current_suit_leggings   | Gets the name of the player's current suit leggings.                                                 |
 | current_suit_boots      | Gets the name of the player's current suit boots.                                                    |
 | balance                 | Gets the player's current balance (Vault required).                                                  |
-| keys                    | Gets the palyer's current treasure chest key count.                                                  |
+| keys                    | Gets the player's current treasure chest key count.                                                  |
 | gadgets_enabled         | Returns "true" if the player has gadgets enabled, "false" otherwise.                                 |
 | morph_selfview          | Returns "true" if the player has morph selfview enabled, "false" otherwise (LibsDisguises required). |
 | treasurechest_active    | Returns "true" if the player is currently using a treasure chest, "false" otherwise.                 |
