@@ -10,7 +10,7 @@
 **A:** Ensure you're using a supported version of Spigot (1.8.8, 1.12.2, 1.18.2, or 1.19). Also check that there are no errors in the console. If you can't resolve the errors yourself, please drop into the [Discord server](https://discord.gg/UKAnmXC).
 
 ## Q: What are the permissions?
-**A:** The most up-to-date list can be found in the UC plugin folder on your server, but you can also check the [wiki page](https://github.com/iSach/UltraCosmetics/wiki/Permissions) or http://bit.ly/PermsUC.
+**A:** The most up-to-date list can be found in the UC plugin folder on your server, but you can also check the [wiki page](https://github.com/iSach/UltraCosmetics/wiki/Permissions).
 
 ## Q: How can I get help/report bugs/request features?
 **A:** For requesting features, use the [Issues](https://github.com/iSach/UltraCosmetics/issues) tab. For support or bug reports, join the [UC Discord server](https://discord.gg/UKAnmXC). Asking in the #english channel will likely get you the fastest support, but there are also French and Spanish support channels.
