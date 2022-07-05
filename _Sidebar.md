@@ -15,10 +15,10 @@
 [[Treasure Chests|Treasure-Chests]]  
 [[WorldGuard Integration|WorldGuard-integration]]
 ***
-**Misc.**  
+**Misc.**
+[[Supported Configurations|Supported-Configurations]]
 [[Translations|Translations]]  
 [[Servers Using UC|Servers-using-UC]]  
-[[Supported Configurations|Supported-Configurations]]
 ***
 [![Version](https://img.shields.io/spiget/version/10905?label=version)](https://www.spigotmc.org/resources/10905/)
 [![View on SpigotMC](https://img.shields.io/badge/view%20on-spigotmc-orange.svg)](https://www.spigotmc.org/resources/10905/)  
