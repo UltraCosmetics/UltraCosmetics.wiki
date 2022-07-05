@@ -1,1 +1,1 @@
-UltraCosmetics is an **open-source**, **free** Minecraft plugin with **tons** of features.
+The Wiki was last updated for UltraCosmetics `2.8-DEV-b4`
