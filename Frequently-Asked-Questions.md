@@ -1,4 +1,4 @@
-- [Q: The plugin doesn't load, it's red. Why?](#q-the-plugin-doesnt-load-its-red-why)
+- [Q: The plugin doesn't start. Why?](#q-the-plugin-doesnt-start-why)
 - [Q: What are the permissions?](#q-what-are-the-permissions)
 - [Q: How can I get help/report bugs/request features?](#q-how-can-i-get-helpreport-bugsrequest-features)
 - [Q: How do I add/remove the ender chest from everyone's hotbars?](#q-how-do-i-addremove-the-ender-chest-from-everyones-hotbars)
@@ -6,8 +6,8 @@
 - [Q: How can I make it so players teleport to a specific spot when opening a treasure chest?](#q-how-can-i-make-it-so-players-teleport-to-a-specific-spot-when-opening-a-treasure-chest)
 - [Q: Where is the reload command?](#q-where-is-the-reload-command)
 
-## Q: The plugin doesn't load, it's red. Why?
-**A:** Ensure you're using a supported version of Spigot (1.8.8, 1.12.2, 1.18.2, or 1.19). Also check that there are no errors in the console. If you can't resolve the errors yourself, please drop into the [Discord server](https://discord.gg/UKAnmXC).
+## Q: The plugin doesn't start. Why?
+**A:** Ensure you're using a [supported configuration](https://github.com/iSach/UltraCosmetics/wiki/Supported-Configurations). Also check that there are no errors in the console. If you can't resolve the errors yourself, please drop into the [Discord server](https://discord.gg/UKAnmXC).
 
 ## Q: What are the permissions?
 **A:** The most up-to-date list can be found in the UC plugin folder on your server, but you can also check the [wiki page](https://github.com/iSach/UltraCosmetics/wiki/Permissions).
