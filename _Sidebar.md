@@ -15,9 +15,8 @@
 [[Treasure Chests|Treasure-Chests]]  
 [[WorldGuard Integration|WorldGuard-integration]]
 ***
-**Misc.**
-
-[[Supported Configurations|Supported-Configurations]]
+**Misc.** 
+[[Supported Configurations|Supported-Configurations]] 
 [[Translations|Translations]]  
 [[Servers Using UC|Servers-using-UC]]  
 ***
