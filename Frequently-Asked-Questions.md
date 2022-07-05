@@ -16,7 +16,7 @@
 **A:** For requesting features, use the [Issues](https://github.com/iSach/UltraCosmetics/issues) tab. For support or bug reports, join the [UC Discord server](https://discord.gg/UKAnmXC). Asking in the #english channel will likely get you the fastest support, but there are also French and Spanish support channels.
 
 ## Q: How do I add/remove the ender chest from everyone's hotbars?
-**A:** In `config.yml`, under the `Menu-Item` section, set `Enabled` to `true` (or `false` if you want to disable it), and restart the server. Then you can use `/uc menu main` to open the UltraCosmetics main menu.
+**A:** In `config.yml`, under the `Menu-Item` section, set `Enabled` to `true` (or `false` if you want to disable it), and restart the server. Then you can use `/uc menu` to open the UltraCosmetics main menu.
 
 ## Q: I only get money from treasure chests. What's up?
 **A:** Users that have permission to use every cosmetic, such as with OP, `*` permission, or `ultracosmetics.allcosmetics`, will not be able to win more cosmetics.
@@ -25,4 +25,4 @@
 **A:** Set the config options at the path `TreasureChest.Location` (X, Y, Z, World)
 
 ## Q: Where is the reload command?
-**A:** There currently isn't one, much of UC would need to be rewritten to support that. For now, just restart the server.
+**A:** Currently, only the plugin's messages can be reloaded. Much of UC would need to be rewritten to support a complete reload. For now, you need to restart the server.
