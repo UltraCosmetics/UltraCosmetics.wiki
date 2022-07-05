@@ -18,6 +18,7 @@
 **Misc.**  
 [[Supported Configurations|Supported-Configurations]]  
 [[Translations|Translations]]  
+[[Development Builds|Development-Builds]]  
 [[Servers Using UC|Servers-using-UC]]  
 ***
 [![Version](https://img.shields.io/spiget/version/10905?label=version)](https://www.spigotmc.org/resources/10905/)
