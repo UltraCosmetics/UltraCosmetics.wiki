@@ -25,4 +25,4 @@
 **A:** Set the config options at the path `TreasureChest.Location` (X, Y, Z, World)
 
 ## Q: Where is the reload command?
-**A:** Currently, only the plugin's messages can be reloaded. Much of UC would need to be rewritten to support a complete reload. For now, you need to restart the server.
+**A:** Currently, only UC's messages can be reloaded. Much of UC would need to be rewritten to support a complete reload. For now, you need to restart the server.
