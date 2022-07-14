@@ -1,1 +1,2 @@
-- [Finnish](https://pastebin.com/z9eH2G2i) (by Aapo) (~UC 2.5.11)
+You can help translate UltraCosmetics on our [Crowdin Page](https://crowdin.com/project/ultracosmetics).
+Your translations will then be included in the next UC version.
