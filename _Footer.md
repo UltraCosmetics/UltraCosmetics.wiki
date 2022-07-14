@@ -1,1 +1,1 @@
-The Wiki was last updated for UltraCosmetics `2.8-DEV-b4`
+The Wiki was last updated for UltraCosmetics `2.8-DEV-b5`
