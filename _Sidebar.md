@@ -23,4 +23,4 @@
 ***
 [![Version](https://img.shields.io/spiget/version/10905?label=version)](https://www.spigotmc.org/resources/10905/)
 [![View on SpigotMC](https://img.shields.io/badge/view%20on-spigotmc-orange.svg)](https://www.spigotmc.org/resources/10905/)  
-[![Discord](https://discordapp.com/api/guilds/185055040036143104/widget.png)](https://discord.gg/0125SVBfnBFwl7XOP)  
+[![Discord](https://discordapp.com/api/guilds/185055040036143104/widget.png)](https://discord.gg/PgSXZT37JV)  
