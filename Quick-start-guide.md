@@ -2,13 +2,13 @@
 To use some features of the plugin, you'll need to install other plugins. If you don't have these plugins, the feature(s) won't be enabled.  
 
 > **A modern permissions plugin (such as [LuckPerms](https://www.spigotmc.org/resources/28140/)) is required for:**
-  - [Treasure Chests](https://github.com/iSach/UltraCosmetics/wiki/Treasure-Chests)
+  - [Treasure Chests](https://github.com/datatags/UltraCosmetics/wiki/Treasure-Chests)
 > **[Vault](http://bit.ly/VaultPlugin) (with [an economy plugin](https://github.com/MilkBowl/Vault#supported-plugins)) or [PlayerPoints](https://www.spigotmc.org/resources/playerpoints.80745/) is required for:**
-  - Money Loot from [Treasure Chests](https://github.com/iSach/UltraCosmetics/wiki/Treasure-Chests).
-  - The [Ammo System](https://github.com/iSach/UltraCosmetics/wiki/Ammo-System).  
-  - The money option with [Pet Renaming](https://github.com/iSach/UltraCosmetics/wiki/Pet-Renaming).
+  - Money Loot from [Treasure Chests](https://github.com/datatags/UltraCosmetics/wiki/Treasure-Chests).
+  - The [Ammo System](https://github.com/datatags/UltraCosmetics/wiki/Ammo-System).  
+  - The money option with [Pet Renaming](https://github.com/datatags/UltraCosmetics/wiki/Pet-Renaming).
 > **[Lib's Disguises](https://www.spigotmc.org/resources/81/) and consequently [ProtocolLib](https://www.spigotmc.org/resources/1997/) are required for:**
-  - [Morphs](https://github.com/iSach/UltraCosmetics/wiki/Morphs)
+  - [Morphs](https://github.com/datatags/UltraCosmetics/wiki/Morphs)
 
 ## Setup
 
@@ -21,7 +21,7 @@ After running UltraCosmetics for the first time, configuration files will be gen
 
 
 - `Treasure-Chests.Key-Price`: how much it should cost to buy treasure chests through the GUI. Set to -1 to prevent purchasing, meaning they can only be obtained with `/uc give key`
-- `Menu-Item.Enabled`: Set this to true if you want players to receive an unmovable ender chest in their hotbar which they can use to equip gadgets. When this is not enabled, players can still use `/uc menu main` to open the menu, if they have [permission](https://github.com/iSach/UltraCosmetics/wiki/Permissions).
+- `Menu-Item.Enabled`: Set this to true if you want players to receive an unmovable ender chest in their hotbar which they can use to equip gadgets. When this is not enabled, players can still use `/uc menu main` to open the menu, if they have [permission](https://github.com/datatags/UltraCosmetics/wiki/Permissions).
 - `Enabled-Worlds`: a list of worlds where cosmetics (and the menu item) should be enabled. Defaults to `*` which is all worlds.
 
 ## Testing
