@@ -25,7 +25,7 @@ After running UltraCosmetics for the first time, configuration files will be gen
 - `Enabled-Worlds`: a list of worlds where cosmetics (and the menu item) should be enabled. Defaults to `*` which is all worlds.
 
 ## Testing
-Now that you've configured the plugin (or at least started,) you can test it. (If anything doesn't work, jump down to the troubleshooting section.) The main thing to test is the treasure chests.
+Now that you've configured the plugin (or at least started) you can test it. (If anything doesn't work, jump down to the troubleshooting section.) The main thing to test is the treasure chests.
 1. Set yourself to **standard user permissions**, because treasure chests will only give you money (and won't give you cosmetics) if you're opped or otherwise have all UC permissions.
 2. Open the GUI with the menu item or `/uc menu main` and click the tripwire hook button at the top. This should let you buy keys.
 3. After you've bought a key, click the chest button to open the treasure chest.
@@ -49,4 +49,4 @@ Make sure you correctly set `Permission-Add-Command` for your permissions plugin
 
 This message means gadgets are disabled for your account specifically. Run `/uc gadgets` to re-enable gadgets.
 
-If you're having an issue not covered here or you have other questions, [join the UltraCosmetics Discord Server](https://discord.gg/UKAnmXC).
+If you're having an issue not covered here, or you have other questions, join the [UltraCosmetics Discord Server](https://discord.gg/PgSXZT37JV).
