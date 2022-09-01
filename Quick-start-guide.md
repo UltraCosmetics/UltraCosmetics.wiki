@@ -3,7 +3,7 @@ To use some features of the plugin, you'll need to install other plugins. If you
 
 > **A modern permissions plugin (such as [LuckPerms](https://www.spigotmc.org/resources/28140/)) is required for:**
   - [Treasure Chests](https://github.com/datatags/UltraCosmetics/wiki/Treasure-Chests)
-> **[Vault](http://bit.ly/VaultPlugin) (with [an economy plugin](https://github.com/MilkBowl/Vault#supported-plugins)) or [PlayerPoints](https://www.spigotmc.org/resources/playerpoints.80745/) is required for:**
+> **[Vault](https://bit.ly/VaultPlugin) (with [an economy plugin](https://github.com/MilkBowl/Vault#supported-plugins)) or [PlayerPoints](https://www.spigotmc.org/resources/playerpoints.80745/) is required for:**
   - Money Loot from [Treasure Chests](https://github.com/datatags/UltraCosmetics/wiki/Treasure-Chests).
   - The [Ammo System](https://github.com/datatags/UltraCosmetics/wiki/Ammo-System).  
   - The money option with [Pet Renaming](https://github.com/datatags/UltraCosmetics/wiki/Pet-Renaming).
