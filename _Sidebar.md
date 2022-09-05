@@ -8,12 +8,21 @@
 [[Commands|Commands]]  
 [[Economy|Economy]]  
 [[Emote Animations|Emote-Animations]]  
-[[Morphs|Morphs]]  
 [[Permissions|Permissions]]  
 [[Pet Renaming|Pet-Renaming]]  
 [[PlaceholderAPI|PlaceholderAPI]]  
 [[Treasure Chests|Treasure-Chests]]  
 [[WorldGuard Integration|WorldGuard-integration]]
+***
+**Cosmetics**  
+[[Pets|Pets]]  
+[[Gadgets|Gadgets]]  
+[[Particle Effects|Particle-Effects]]  
+[[Mounts|Mounts]]  
+[[Morphs|Morphs]]  
+[[Hats|Hats]]  
+[[Suits|Suits]]  
+[[Emotes|Emotes]]  
 ***
 **Misc.**  
 [[Supported Configurations|Supported-Configurations]]  
