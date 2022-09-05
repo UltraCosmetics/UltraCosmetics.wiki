@@ -14,7 +14,7 @@
 [[Treasure Chests|Treasure-Chests]]  
 [[WorldGuard Integration|WorldGuard-integration]]
 ***
-**Cosmetics**  
+**Cosmetics** (WIP)  
 [[Pets|Pets]]  
 [[Gadgets|Gadgets]]  
 [[Particle Effects|Particle-Effects]]  
