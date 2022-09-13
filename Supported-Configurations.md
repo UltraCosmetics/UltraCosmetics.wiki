@@ -9,7 +9,7 @@ If you're looking to properly run UC on a specific MC version, this table will t
 
 | MC version | UC version |
 | ---------- | ---------- |
-| 1.8.8, 1.12.2, 1.18.2, 1.19.2 | **[Latest](https://www.spigotmc.org/resources/10905/download?version=469329)** |
+| 1.8.8, 1.12.2, 1.18.2, 1.19.2 | **[Latest](https://www.spigotmc.org/resources/10905/download?version=469333)** |
 | 1.16.5, 1.17.1, 1.19 | [2.7](https://www.spigotmc.org/resources/10905/download?version=455012) |
 | 1.14.4, 1.15.2 | [2.6.1](https://www.spigotmc.org/resources/10905/download?version=447793) |
 | 1.13.2, 1.18 - 1.18.1 | [2.6b](https://www.spigotmc.org/resources/10905/download?version=442002) |
