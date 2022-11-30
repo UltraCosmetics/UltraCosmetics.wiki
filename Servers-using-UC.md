@@ -9,4 +9,3 @@ e.g.: `mc.myserver.com (1.9.4)`
 - play.thedivinemc.com (confirmed, 1.18.1)
 - play.starmc.it (1.7.x - 1.18.x) (Fully Italian Server)
 - play.miningdragon.nl (1.19.2)
-- chino.akari.best (1.19.2)
