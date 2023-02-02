@@ -77,6 +77,8 @@ Example for PowerRanks: `Permission-Add-Command: pr addplayerperm %name% %permis
 
 Example for GroupManager: `Permission-Add-Command: manuaddp %name% %permission%`
 
+Example for PermissionsEx: `Permission-Add-Command: pex user %name% add %permission%`
+
 - `%name%` is the player's username.
 - `%permission%` is the permission being added.
 
