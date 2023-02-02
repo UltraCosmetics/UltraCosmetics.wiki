@@ -66,7 +66,7 @@ Here is a diagram that shows most of the options.
 Note: for large chests, the `around-center` block is repeated so it occupies a 7x7 area.
 
 # Giving Permissions
-Permissions are given with a command. By default, it's `'!lp-api'`, which uses the [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) API to add permissions. If you use a different plugin, change `Permission-Add-Command`.
+Permissions are given with a command. By default, it's `'!lp-api'`, which uses the [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) API to add permissions. If you use a different plugin, change `Permission-Add-Command` to the command you use to give a specific permission to a specific player, like the examples below.
 
 ## Examples:
 **Do not manually replace the placeholders `%name%` and `%permission%`, they will be automatically replaced by UltraCosmetics.**
