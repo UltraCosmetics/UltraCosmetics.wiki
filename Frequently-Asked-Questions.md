@@ -25,4 +25,4 @@
 **A:** Set the config options at the path `TreasureChest.Location` (X, Y, Z, World)
 
 ## Q: Where is the reload command?
-**A:** Currently, only UC's messages can be reloaded. Much of UC would need to be rewritten to support a complete reload. For now, you need to restart the server.
+**A:** If you're running UC v3 or higher, you can use `/uc reload`. Running this command on versions below v3 will not reload the config.
