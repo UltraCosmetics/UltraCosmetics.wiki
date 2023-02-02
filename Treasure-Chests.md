@@ -4,30 +4,31 @@ For people who don't know what Treasure Chests are, it's a system similar to CS:
 In version 2.0, Treasure Chests can work without the [Ammo System](https://github.com/datatags/UltraCosmetics/wiki/Ammo-System) or [Vault](http://bit.ly/VaultPlugin).
 Below is more information about Treasure Chests, how to use them, and how to customize them.
 
-# How Do I Activate Treasure Chests?
+# Configuration
+
+## How Do I Activate Treasure Chests?
 In the configuration file, go to the Treasure Chests section and change `Enabled: false` to `Enabled: true`.  
 You must restart the server for the changes to take effect.
 
-# Loot
+## Loot
 What loot options are available for Treasure Chests?
 - Money
 - Gadget Ammo
-- Gadgets
-- Mounts
-- Pets
-- Morphs
-- Suits
-- Hats
-- Particle Effects
+- All types of cosmetics
+- Custom commands
 
 You can change the chance of each loot, if a message should broadcast or not, and for some loot (e.g. ammo), you can specify a maximum amount can be earned. Under each cosmetic item further down in the configuration, you can choose whether it can be found in Treasure Chests or not (`Can-Be-Found-In-Treasure-Chests`).
 
-Money Loot requires [Vault](http://bit.ly/VaultPlugin) and an economy plugin that supports Vault (such as EssentialsX). Ammo Loot requires the [Ammo System](https://github.com/datatags/UltraCosmetics/wiki/Ammo-System) to be enabled.
+Money Loot requires [Vault](http://bit.ly/VaultPlugin) and an economy plugin that supports Vault (such as EssentialsX). Ammo Loot requires the [Ammo System](https://github.com/datatags/UltraCosmetics/wiki/Ammo-System) to be enabled. If the requirements for one of the loot options isn't followed, it will simply be disabled. The rest will still work.
 
-If the requirements for one of the loot options isn't followed, it will simply be disabled. The rest will still work.
+If you'd like to change how many rewards are given per key, you can set `TreasureChests.Count` in the config. Minimum is 1, max is 4 (or 12 for large chests, see below.)
 
-# Opening a Chest
-To open a chest, you can either click the Treasure Chest item in the main menu, or use the command `/uc treasure <player> <x> <y> <z> <world>` (requires the permission: `ultracosmetics.command.treasure`). In order to open a Treasure Chest, you'll need a free area of 5x5 around you.
+## Large chests
+
+Setting `TreasureChests.Large` to `true` in the config will make chests take up more space than normal, but this allows you to give more rewards per chest.
+
+## Opening a Chest
+To open a chest, you can either click the Treasure Chest item in the main menu, or use the command `/uc treasure <player> <x> <y> <z> <world>` (requires the permission: `ultracosmetics.command.treasure`). In order to open a Treasure Chest, you'll need a free area of 5x5 around you (7x7 for a large chest.)
 
 # Treasure Keys
 You'll need a key to open a Treasure Chest. You can get a key by:
@@ -62,10 +63,20 @@ Designs:
 Here is a diagram that shows most of the options.
 ![Treasure Chest Diagram](http://puu.sh/m714B/db7700fded.png)
 
+Note: for large chests, the `around-center` block is repeated so it occupies a 7x7 area.
+
 # Giving Permissions
-Permissions are given with a command. By default, it's the command to add permissions with [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/). 
-If you use a different plugin, change the command at the bottom of the Treasure Chest section labeled `Permission-Add-Command`.  
-`Permission-Add-Command: lp user %name% permission set %permission% true [server] [world]` (last two arguments are optional)
+Permissions are given with a command. By default, it's `'!lp-api'`, which uses the [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) API to add permissions. If you use a different plugin, change `Permission-Add-Command`.
+
+## Examples:
+**Do not manually replace the placeholders `%name%` and `%permission%`, they will be automatically replaced by UltraCosmetics.**
+
+Command example for LuckPerms (obsolete): `Permission-Add-Command: lp user %name% permission set %permission% true [server] [world]`
+
+Example for PowerRanks: `Permission-Add-Command: pr addplayerperm %name% %permission%`
+
+Example for GroupManager: `Permission-Add-Command: manuaddp %name% %permission%`
+
 - `%name%` is the player's username.
 - `%permission%` is the permission being added.
 
