@@ -80,6 +80,7 @@ Example for GroupManager: `Permission-Add-Command: manuaddp %name% %permission%`
 - `%name%` is the player's username.
 - `%permission%` is the permission being added.
 
+**\[Beta Option\]** Set `Permission-Add-Command` to `''` to have UltraCosmetics store the unlocked cosmetics without using a permissions plugin.
 
 # FAQ
 **Q:** Can you do it like Mineplex?  
