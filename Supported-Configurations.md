@@ -9,19 +9,14 @@ If you're looking to properly run UC on a specific MC version, this table will t
 
 | MC version | UC version |
 | ---------- | ---------- |
-| Any | v3 dev builds ([#beta-announcements](https://discord.com/channels/185055040036143104/625084357635211294)) |
-| 1.8.8, 1.12.2, 1.18.2, 1.19.3 | **[Latest](https://www.spigotmc.org/resources/10905/download?version=469333)** |
-| 1.19.2 | [2.9.2](https://www.spigotmc.org/resources/1-8-8-1-19-3-ultra-cosmetics-opensource-free.10905/download?version=476269) |
-| 1.16.5, 1.17.1, 1.19 | [2.7](https://www.spigotmc.org/resources/10905/download?version=455012) |
-| 1.14.4, 1.15.2 | [2.6.1](https://www.spigotmc.org/resources/10905/download?version=447793) |
-| 1.13.2, 1.18 - 1.18.1 | [2.6b](https://www.spigotmc.org/resources/10905/download?version=442002) |
-| 1.8 - 1.8.7, 1.9 - 1.12.1, 1.13 - 1.13.1, 1.14-1.14.3, 1.16 - 1.16.4 | [2.5.11](https://www.spigotmc.org/resources/10905/download?version=412471) |
+| Any (except 1.19.0) | **[Latest](https://www.spigotmc.org/resources/10905/download?version=488922)** |
+| 1.19.0 | [2.7](https://www.spigotmc.org/resources/10905/download?version=455012) |
 
 ## Supported Databases
 
 | Database | Support |
 | -------- | ------- |
 | MariaDB 10.5 | Yes |
-| MySQL 5.7 | Sometimes / dev builds always |
-| MySQL 8 | Only on MC 1.16.5 and up |
+| MySQL 5.7 | Yes |
+| MySQL 8 | Yes |
 | Other | **?** |
