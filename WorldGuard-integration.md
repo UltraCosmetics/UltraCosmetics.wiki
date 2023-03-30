@@ -8,10 +8,38 @@ UltraCosmetics supports both WorldGuard v6 (1.12-) and v7 (1.13+), and provides 
 
 If you don't want UC to link with WorldGuard for any reason, you can disable it in the config under `WorldGuard-Integration`.
 
+## Setting `uc-blocked-categories`
+
+The `uc-blocked-categories` flag is an unusual type of flag in that it has only a certain list of values it allows, and it can have multiple of those values. It's a little confusing, but some examples should clear it up.
+
+### Setting blocked categories
+
+Block pets and gadgets from being used in the region `spawn`:
+```
+/rg flag spawn uc-blocked-categories PETS,GADGETS
+```
+
+### Clearing blocked categories
+
+Exactly the same as clearing any other WorldGuard flag:
+```
+/rg flag spawn uc-blocked-categories
+```
+
+### Setting blocked categories to an empty list
+
+This is different than clearing the flag, in that it will override a parent region's blocked categories with an empty list rather than inheriting the parent region's value. The way you do this is simply pass a single comma (`,`) as a value instead of a list of categories. For example, if you wanted to block pets everywhere except the region `spawn`, you could do these two commands:
+```
+/rg flag __global__ uc-blocked-categories PETS
+/rg flag spawn uc-blocked-categories ,
+```
+
 # Troubleshooting
 
 ### This message is printed on startup: `WorldGuard is not enabled yet! Is WorldGuard up to date? Is another plugin interfering with the load order?`
 
-This is usually caused by either WorldGuard not starting correctly, or by another plugin doing something bad with its dependencies. For example, UltimateStacker is known to break UC's WorldGuard integration by trying to load both before and after WorldGuard, which obviously makes no sense.
+This is usually caused by either WorldGuard not starting correctly, Paper breaking load order, or another plugin doing something bad with its dependencies. For example, UltimateStacker is known to break UC's WorldGuard integration by trying to load both before and after WorldGuard, which obviously makes no sense.
 
-To fix this, you should be able to manually remove the problematic `loadbefore` from the offending plugin's `plugin.yml`.
+To fix WorldGuard not starting correctly, ensure you're using the correct version of it for your server (i.e. 6.x for <1.12, 7.x for >1.13)
+If the problem is Paper messing with load order, ensure you are not using the startup flag `-Dpaper.useLegacyPluginLoading=true`
+If the problem is another plugin messing with dependencies, you should be able to manually remove the problematic `loadbefore` from the offending plugin's `plugin.yml`.
