@@ -13,7 +13,6 @@ To use some features of the plugin, you'll need to install other plugins. If you
 ## Setup
 
 After running UltraCosmetics for the first time, configuration files will be generated that you can edit. (Hint: when talking about configs, the key `X.Y` means the configuration option `Y` found in the section `X`.) Here are the most important settings to check out when installing the plugin:
-- First and **most importantly**, `Treasure-Chests.Permission-Add-Command`. (Ctrl+F for `Permission-Add-Command` if you can't find it.) See the [wiki page](https://github.com/datatags/UltraCosmetics/wiki/Treasure-Chests#giving-permissions) for this option.
 
 - `Treasure-Chests.Key-Price`: how much it should cost to buy treasure chests through the GUI. Set to -1 to prevent purchasing, meaning they can only be obtained with `/uc give key`
 - `Menu-Item.Enabled`: Set this to true if you want players to receive an unmovable ender chest in their hotbar which they can use to equip gadgets. When this is not enabled, players can still use `/uc menu main` to open the menu, if they have [permission](https://github.com/datatags/UltraCosmetics/wiki/Permissions).
