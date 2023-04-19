@@ -66,7 +66,9 @@ Here is a diagram that shows most of the options.
 Note: for large chests, the `around-center` block is repeated so it occupies a 7x7 area.
 
 # Giving Permissions
-Permissions are given with a command. By default, it's `'!lp-api'`, which uses the [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) API to add permissions. If you use a different plugin, change `Permission-Add-Command` to the command you use to give a specific permission to a specific player, like the examples below.
+By default, UltraCosmetics will store unlocked cosmetics in player data files or the connected SQL database (this is indicated by `Permission-Add-Command: ''`). Previously, UC would store unlocked cosmetics using permissions, and this is still supported, but no longer required. If you'd like to learn how to link UC with a permissions plugin in this way, read on.
+
+The easiest way to link UC with LuckPerms is by setting `Permission-Add-Command: '!lp-api'`, which uses the [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) API to add permissions. If you use a different plugin, change `Permission-Add-Command` to the command you use to give a specific permission to a specific player, like the examples below.
 
 ## Examples:
 **Do not manually replace the placeholders `%name%` and `%permission%`, they will be automatically replaced by UltraCosmetics.**
@@ -82,11 +84,9 @@ Example for PermissionsEx: `Permission-Add-Command: pex user %name% add %permiss
 - `%name%` is the player's username.
 - `%permission%` is the permission being added.
 
-**\[Beta Option\]** Set `Permission-Add-Command` to `''` to have UltraCosmetics store the unlocked cosmetics without using a permissions plugin.
-
 # FAQ
-**Q:** Can you do it like Mineplex?  
-**A:** No, but you can utilize the `/uc treasure <player> <x> <y> <z> <world>` command, which teleports the player to coords and opens a Treasure Chest for them.  
+**Q:** Can you set a specific place for treasure chests to be opened?  
+**A:** Yes, you can either set `TreasureChest.Locations` in the config to do it every time, or you can use `/uc treasure <player> <x> <y> <z> <world>` command to open a treasure chest at that position just once.  
 
 **Q:** Can I add custom loot?  
 **A:** You can add custom loots that execute a command upon reception.
