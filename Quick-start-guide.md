@@ -2,6 +2,7 @@
 To use some features of the plugin, you'll need to install other plugins. If you don't have these plugins, the feature(s) won't be enabled.  
 
 > **A modern permissions plugin (such as [LuckPerms](https://www.spigotmc.org/resources/28140/)) is highly recommended**
+
 > **[Vault](https://bit.ly/VaultPlugin) (with an economy plugin that supports it) or [PlayerPoints](https://www.spigotmc.org/resources/playerpoints.80745/) is required for:**
   - Money Loot from [Treasure Chests](https://github.com/datatags/UltraCosmetics/wiki/Treasure-Chests).
   - The [Ammo System](https://github.com/datatags/UltraCosmetics/wiki/Ammo-System).  
