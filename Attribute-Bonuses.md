@@ -10,7 +10,7 @@ Attribute-Bonus:
   SUITS_HELMET:
   SUITS_CHESTPLATE:
   SUITS_LEGGINGS:
-  SUITS_BOOOTS:
+  SUITS_BOOTS:
 ```
 
 For each attribute type you want to increase, add a line with the [Spigot name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html) of the attribute. If you just want to add armor points, use the attribute GENERIC_ARMOR. You could also subtract attribute points with a negative number.
