@@ -9,6 +9,7 @@
 [[Commands|Commands]]  
 [[Economy|Economy]]  
 [[Emote Animations|Emote-Animations]]  
+[[Main Menu Customization|Main-Menu-Customization]]  
 [[Permissions|Permissions]]  
 [[Pet Renaming|Pet-Renaming]]  
 [[PlaceholderAPI|PlaceholderAPI]]  
