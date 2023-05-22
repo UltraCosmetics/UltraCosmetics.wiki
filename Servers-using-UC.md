@@ -10,3 +10,4 @@ e.g.: `mc.myserver.com (1.9.4)`
 - play.starmc.it (1.7.x - 1.18.x) (Fully Italian Server)
 - play.miningdragon.nl (1.19.2)
 - play.democraft.ml (1.18.2+) (French Server - Crossplay)
+- play.actinium-networks.site (1.19.4)
