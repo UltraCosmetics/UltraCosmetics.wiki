@@ -3,7 +3,7 @@ To use some features of the plugin, you'll need to install other plugins. If you
 
 > **A modern permissions plugin (such as [LuckPerms](https://www.spigotmc.org/resources/28140/)) is highly recommended**
 
-> **[Vault](https://bit.ly/VaultPlugin) (with an economy plugin that supports it) or [PlayerPoints](https://www.spigotmc.org/resources/playerpoints.80745/) is required for:**
+> **[Vault](https://bit.ly/VaultPlugin) (with an economy plugin that supports it), Treasury, PEconomy, or [PlayerPoints](https://www.spigotmc.org/resources/playerpoints.80745/) is required for:**
   - Money Loot from [Treasure Chests](https://github.com/datatags/UltraCosmetics/wiki/Treasure-Chests).
   - The [Ammo System](https://github.com/datatags/UltraCosmetics/wiki/Ammo-System).  
   - The money option with [Pet Renaming](https://github.com/datatags/UltraCosmetics/wiki/Pet-Renaming).
@@ -29,7 +29,7 @@ Now that you've configured the plugin (or at least started) you can test it. (If
 
 #### Nothing happens when clicking the tripwire hook button
 
-You need to install Vault + an economy plugin (such as Essentials) OR install PlayerPoints.
+You need to install a supported economy bridge such as Vault, Treasury, or PEconomy, OR install PlayerPoints.
 
 #### "Not enough room" when opening a treasure chest
 
