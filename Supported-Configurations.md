@@ -1,5 +1,5 @@
 ## Supported Server Software
-Any Spigot-based server software should run UC. [Paper](https://papermc.io/) is highly recommended.
+Any Spigot-based server software should run UC. [Paper](https://papermc.io/downloads/paper) is highly recommended.
 
 Any "Forge with Bukkit merging software" like Mohist may work with UC, but you will likely experience some issues that cannot be fixed in UC itself.
 
