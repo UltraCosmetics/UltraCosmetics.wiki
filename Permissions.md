@@ -1,24 +1,24 @@
-UltraCosmetics v3.0-DEV-b2 permissions.
+UltraCosmetics v3.3 permissions.
 
-Generated automatically on 12/3/22
+Generated automatically on 7/31/23
 
-
-### General permissions, enabled by default
+### General permissions, enabled by default:
   - ultracosmetics.receivechest
   - ultracosmetics.openmenu
 
-### Treasure Chests
+### Treasure Chests:
   - ultracosmetics.treasurechests.buykey (enabled by default)
 
-### Bypass perms
+### Bypass perms:
   - ultracosmetics.bypass.disabledcommands
   - ultracosmetics.bypass.cooldown (granted to no one by default)
 
-### Commands
+### Commands:
   - ultracosmetics.command.*
+  - ultracosmetics.command.help
+  - ultracosmetics.command.menu (enabled by default)
   - ultracosmetics.command.gadgets (enabled by default)
   - ultracosmetics.command.selfview (enabled by default)
-  - ultracosmetics.command.menu (enabled by default)
   - ultracosmetics.command.give
   - ultracosmetics.command.toggle (enabled by default)
   - ultracosmetics.command.clear (enabled by default)
@@ -32,11 +32,11 @@ Generated automatically on 12/3/22
   - ultracosmetics.command.permission
   - ultracosmetics.command.rename
 
-### Other
+### Other:
   - ultracosmetics.allcosmetics
   - ultracosmetics.updatenotify
 
-### Pets
+### Pets:
   - ultracosmetics.pets.*
   - ultracosmetics.pets.piggy
   - ultracosmetics.pets.easterbunny
@@ -51,6 +51,7 @@ Generated automatically on 12/3/22
   - ultracosmetics.pets.bat
   - ultracosmetics.pets.sheep
   - ultracosmetics.pets.wither
+  - ultracosmetics.pets.slime
   - ultracosmetics.pets.silverfish
   - ultracosmetics.pets.blaze
   - ultracosmetics.pets.creeper
@@ -61,8 +62,10 @@ Generated automatically on 12/3/22
   - ultracosmetics.pets.spider
   - ultracosmetics.pets.endermite
   - ultracosmetics.pets.guardian
+  - ultracosmetics.pets.magmacube
   - ultracosmetics.pets.witch
   - ultracosmetics.pets.horse
+  - ultracosmetics.pets.sniffer
   - ultracosmetics.pets.frog
   - ultracosmetics.pets.warden
   - ultracosmetics.pets.allay
@@ -109,7 +112,7 @@ Generated automatically on 12/3/22
   - ultracosmetics.pets.shulker
   - ultracosmetics.pets.pumpling
 
-### Gadgets
+### Gadgets:
   - ultracosmetics.gadgets.*
   - ultracosmetics.gadgets.batblaster
   - ultracosmetics.gadgets.chickenator
@@ -140,7 +143,7 @@ Generated automatically on 12/3/22
   - ultracosmetics.gadgets.blizzardblaster
   - ultracosmetics.gadgets.quakegun
 
-### Particle-Effects
+### Particle Effects:
   - ultracosmetics.particleeffects.*
   - ultracosmetics.particleeffects.snowcloud
   - ultracosmetics.particleeffects.bloodhelix
@@ -152,6 +155,7 @@ Generated automatically on 12/3/22
   - ultracosmetics.particleeffects.enchanted
   - ultracosmetics.particleeffects.inferno
   - ultracosmetics.particleeffects.angelwings
+  - ultracosmetics.particleeffects.rainbowwings
   - ultracosmetics.particleeffects.superhero
   - ultracosmetics.particleeffects.santahat
   - ultracosmetics.particleeffects.enderaura
@@ -161,8 +165,19 @@ Generated automatically on 12/3/22
   - ultracosmetics.particleeffects.inlove
   - ultracosmetics.particleeffects.magicalrods
   - ultracosmetics.particleeffects.firewaves
+  - ultracosmetics.particleeffects.cursedhalo
+  - ultracosmetics.particleeffects.volcanichalo
+  - ultracosmetics.particleeffects.cursedfootprints
+  - ultracosmetics.particleeffects.springfootprints
+  - ultracosmetics.particleeffects.shadowfootprints
+  - ultracosmetics.particleeffects.notes
+  - ultracosmetics.particleeffects.hearts
+  - ultracosmetics.particleeffects.enderfootprints
+  - ultracosmetics.particleeffects.arcaneflame
+  - ultracosmetics.particleeffects.divinehalo
+  - ultracosmetics.particleeffects.snowfootprints
 
-### Mounts
+### Mounts:
   - ultracosmetics.mounts.*
   - ultracosmetics.mounts.druggedhorse
   - ultracosmetics.mounts.glacialsteed
@@ -170,8 +185,8 @@ Generated automatically on 12/3/22
   - ultracosmetics.mounts.snake
   - ultracosmetics.mounts.hypecart
   - ultracosmetics.mounts.moltensnake
+  - ultracosmetics.mounts.slimesnake
   - ultracosmetics.mounts.mountofwater
-  - ultracosmetics.mounts.nyansheep
   - ultracosmetics.mounts.ecologisthorse
   - ultracosmetics.mounts.rudolph
   - ultracosmetics.mounts.walkingdead
@@ -180,12 +195,14 @@ Generated automatically on 12/3/22
   - ultracosmetics.mounts.donkey
   - ultracosmetics.mounts.mule
   - ultracosmetics.mounts.pig
+  - ultracosmetics.mounts.nyansheep
+  - ultracosmetics.mounts.dragon
   - ultracosmetics.mounts.strider
+  - ultracosmetics.mounts.camel
   - ultracosmetics.mounts.slime
   - ultracosmetics.mounts.spider
-  - ultracosmetics.mounts.dragon
 
-### Morphs
+### Morphs:
   - ultracosmetics.morphs.*
   - ultracosmetics.morphs.bat
   - ultracosmetics.morphs.blaze
@@ -199,14 +216,22 @@ Generated automatically on 12/3/22
   - ultracosmetics.morphs.mooshroom
   - ultracosmetics.morphs.villager
   - ultracosmetics.morphs.witch
-  - ultracosmetics.morphs.polarbear
-  - ultracosmetics.morphs.llama
-  - ultracosmetics.morphs.witherskeleton
-  - ultracosmetics.morphs.parrot
   - ultracosmetics.morphs.sheep
-  - ultracosmetics.morphs.elderguardian
+  - ultracosmetics.morphs.cavespider
+  - ultracosmetics.morphs.endermite
+  - ultracosmetics.morphs.guardian
+  - ultracosmetics.morphs.wolf
+  - ultracosmetics.morphs.irongolem
+  - ultracosmetics.morphs.wither
+  - ultracosmetics.morphs.skeleton
+  - ultracosmetics.morphs.zombie
+  - ultracosmetics.morphs.squid
+  - ultracosmetics.morphs.spider
+  - ultracosmetics.morphs.ghast
+  - ultracosmetics.morphs.magmacube
+  - ultracosmetics.morphs.horse
 
-### Hats
+### Hats:
   - ultracosmetics.hats.*
   - ultracosmetics.hats.astronaut
   - ultracosmetics.hats.scared
@@ -366,7 +391,7 @@ Generated automatically on 12/3/22
   - ultracosmetics.hats.y
   - ultracosmetics.hats.z
 
-### Emotes
+### Emotes:
   - ultracosmetics.emotes.*
   - ultracosmetics.emotes.cry
   - ultracosmetics.emotes.angry
@@ -382,16 +407,49 @@ Generated automatically on 12/3/22
   - ultracosmetics.emotes.glowingpumpkin
   - ultracosmetics.emotes.lovestruckallay
 
-### Projectile-Effects
+### Projectile Effects:
   - ultracosmetics.projectileeffects.*
+  - ultracosmetics.projectileeffects.rainbow
+  - ultracosmetics.projectileeffects.christmas
+  - ultracosmetics.projectileeffects.redstonehelix
+  - ultracosmetics.projectileeffects.flamehelix
+  - ultracosmetics.projectileeffects.cursedhelix
+  - ultracosmetics.projectileeffects.soulfirehelix
+  - ultracosmetics.projectileeffects.spark
+  - ultracosmetics.projectileeffects.redstone
+  - ultracosmetics.projectileeffects.flame
+  - ultracosmetics.projectileeffects.water
+  - ultracosmetics.projectileeffects.witch
+  - ultracosmetics.projectileeffects.emerald
+  - ultracosmetics.projectileeffects.note
+  - ultracosmetics.projectileeffects.love
+  - ultracosmetics.projectileeffects.lava
+  - ultracosmetics.projectileeffects.snow
+  - ultracosmetics.projectileeffects.slime
+  - ultracosmetics.projectileeffects.crit
+  - ultracosmetics.projectileeffects.magiccrit
   - ultracosmetics.projectileeffects.explosion
-  - ultracosmetics.projectileeffects.helix
+  - ultracosmetics.projectileeffects.cloud
+  - ultracosmetics.projectileeffects.smoke
+  - ultracosmetics.projectileeffects.portal
+  - ultracosmetics.projectileeffects.dragonbreath
+  - ultracosmetics.projectileeffects.squidink
+  - ultracosmetics.projectileeffects.soulfireflame
+  - ultracosmetics.projectileeffects.snowflake
+  - ultracosmetics.projectileeffects.glowsquid
+  - ultracosmetics.projectileeffects.glowsquidink
+  - ultracosmetics.projectileeffects.scrape
+  - ultracosmetics.projectileeffects.waxoff
+  - ultracosmetics.projectileeffects.waxon
+  - ultracosmetics.projectileeffects.sculksoul
 
-### Death-Effects
+### Death Effects:
   - ultracosmetics.deatheffects.*
   - ultracosmetics.deatheffects.explosion
+  - ultracosmetics.deatheffects.firework
+  - ultracosmetics.deatheffects.lightning
 
-### Suits
+### Suits:
   - ultracosmetics.suits.*
   - ultracosmetics.suits.rave.*
     - ultracosmetics.suits.rave.helmet
@@ -428,4 +486,3 @@ Generated automatically on 12/3/22
     - ultracosmetics.suits.slime.chestplate
     - ultracosmetics.suits.slime.leggings
     - ultracosmetics.suits.slime.boots
-
