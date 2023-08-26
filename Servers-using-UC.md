@@ -12,3 +12,4 @@ e.g.: `mc.myserver.com (1.9.4)`
 - play.democraft.ml (1.18.2+) (French Server - Crossplay)
 - play.actinium-networks.site (1.19.4)
 - mc.orbitalservers.gg (1.7 - 1.20.x) (Australian)
+- playfuni.net (1.8 - 1.20.x) (Taiwan Server)
