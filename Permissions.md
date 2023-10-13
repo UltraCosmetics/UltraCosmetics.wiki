@@ -1,6 +1,6 @@
-UltraCosmetics v3.3 permissions.
+UltraCosmetics v3.4 permissions.
 
-Generated automatically on 7/31/23
+Generated automatically on 10/12/23
 
 ### General permissions, enabled by default:
   - ultracosmetics.receivechest
@@ -9,6 +9,19 @@ Generated automatically on 7/31/23
 ### Treasure Chests:
   - ultracosmetics.treasurechests.buykey (enabled by default)
 
+### Menu permissions:
+  - ultracosmetics.menu.all (enabled by default)
+  - ultracosmetics.menu.Pets
+  - ultracosmetics.menu.Mounts
+  - ultracosmetics.menu.Gadgets
+  - ultracosmetics.menu.Death-Effects
+  - ultracosmetics.menu.Projectile-Effects
+  - ultracosmetics.menu.Particle-Effects
+  - ultracosmetics.menu.Emotes
+  - ultracosmetics.menu.main
+  - ultracosmetics.menu.Hats
+  - ultracosmetics.menu.Morphs
+  - ultracosmetics.menu.Suits
 ### Bypass perms:
   - ultracosmetics.bypass.disabledcommands
   - ultracosmetics.bypass.cooldown (granted to no one by default)
@@ -230,6 +243,49 @@ Generated automatically on 7/31/23
   - ultracosmetics.morphs.ghast
   - ultracosmetics.morphs.magmacube
   - ultracosmetics.morphs.horse
+  - ultracosmetics.morphs.allay
+  - ultracosmetics.morphs.frog
+  - ultracosmetics.morphs.warden
+  - ultracosmetics.morphs.tadpole
+  - ultracosmetics.morphs.goat
+  - ultracosmetics.morphs.axolotl
+  - ultracosmetics.morphs.glowsquid
+  - ultracosmetics.morphs.piglin
+  - ultracosmetics.morphs.strider
+  - ultracosmetics.morphs.hoglin
+  - ultracosmetics.morphs.piglinbrute
+  - ultracosmetics.morphs.zoglin
+  - ultracosmetics.morphs.zombifiedpiglin
+  - ultracosmetics.morphs.bee
+  - ultracosmetics.morphs.cat
+  - ultracosmetics.morphs.fox
+  - ultracosmetics.morphs.panda
+  - ultracosmetics.morphs.ocelot
+  - ultracosmetics.morphs.wanderingtrader
+  - ultracosmetics.morphs.pillager
+  - ultracosmetics.morphs.ravager
+  - ultracosmetics.morphs.cod
+  - ultracosmetics.morphs.dolphin
+  - ultracosmetics.morphs.drowned
+  - ultracosmetics.morphs.pufferfish
+  - ultracosmetics.morphs.salmon
+  - ultracosmetics.morphs.tropicalfish
+  - ultracosmetics.morphs.turtle
+  - ultracosmetics.morphs.phantom
+  - ultracosmetics.morphs.parrot
+  - ultracosmetics.morphs.illusioner
+  - ultracosmetics.morphs.llama
+  - ultracosmetics.morphs.evoker
+  - ultracosmetics.morphs.witherskeleton
+  - ultracosmetics.morphs.donkey
+  - ultracosmetics.morphs.vex
+  - ultracosmetics.morphs.vindicator
+  - ultracosmetics.morphs.mule
+  - ultracosmetics.morphs.skeletonhorse
+  - ultracosmetics.morphs.zombiehorse
+  - ultracosmetics.morphs.elderguardian
+  - ultracosmetics.morphs.polarbear
+  - ultracosmetics.morphs.shulker
 
 ### Hats:
   - ultracosmetics.hats.*
@@ -390,6 +446,7 @@ Generated automatically on 7/31/23
   - ultracosmetics.hats.x
   - ultracosmetics.hats.y
   - ultracosmetics.hats.z
+  - ultracosmetics.hats.carvedpumpkinblock
 
 ### Emotes:
   - ultracosmetics.emotes.*
