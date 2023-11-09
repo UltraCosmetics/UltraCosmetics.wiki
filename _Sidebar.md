@@ -7,6 +7,7 @@
 [[Ammo System|Ammo-System]]  
 [[Attribute Bonuses|Attribute-Bonuses]]  
 [[Commands|Commands]]  
+[[Custom Cosmetics|Custom-Cosmetics]]  
 [[Emote Animations|Emote-Animations]]  
 [[Main Menu Customization|Main-Menu-Customization]]  
 [[Permissions|Permissions]]  
