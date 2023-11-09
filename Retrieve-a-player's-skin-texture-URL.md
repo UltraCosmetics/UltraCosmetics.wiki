@@ -1,4 +1,4 @@
-To retrieve a player's current skin texture URL, you can go to `https://sessionserver.mojang.com/session/minecraft/profile/<player's uuid>` with no brackets and no dashes between. This will give you something like this:
+To retrieve a player's current skin texture URL, you can go to `https://sessionserver.mojang.com/session/minecraft/profile/<player's uuid>` with no dashes between. For example, `https://sessionserver.mojang.com/session/minecraft/profile/4566e69fc90748ee8d71d7ba5aa00d20`. This will give you something like this:
 ```json
 {
   "id" : "4566e69fc90748ee8d71d7ba5aa00d20",
