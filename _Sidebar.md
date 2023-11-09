@@ -7,14 +7,18 @@
 [[Ammo System|Ammo-System]]  
 [[Attribute Bonuses|Attribute-Bonuses]]  
 [[Commands|Commands]]  
-[[Economy|Economy]]  
 [[Emote Animations|Emote-Animations]]  
 [[Main Menu Customization|Main-Menu-Customization]]  
 [[Permissions|Permissions]]  
 [[Pet Renaming|Pet-Renaming]]  
-[[PlaceholderAPI|PlaceholderAPI]]  
 [[Treasure Chests|Treasure-Chests]]  
-[[WorldGuard Integration|WorldGuard-integration]]
+***
+**Plugin Integrations**  
+[[ChestSort|ChestSort]]  
+[[Economy|Economy]]  
+[[PlaceholderAPI|PlaceholderAPI]]  
+[[PlayerAuctions|PlayerAuctions]]  
+[[WorldGuard Integration|WorldGuard-integration]]  
 ***
 **Cosmetics** (WIP)  
 [[Pets|Pets]]  
