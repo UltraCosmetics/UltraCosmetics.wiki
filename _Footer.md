@@ -1,1 +1,1 @@
-The Wiki was last updated for UltraCosmetics `3.0-RELEASE`
+The Wiki was last updated for UltraCosmetics `3.4.1-RELEASE`
