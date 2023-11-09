@@ -67,6 +67,7 @@ Finally, the `customization` parameter depends on what pet type you're customizi
 - **Villager**: biome and profession, separated by ':'. Only suppored on 1.14.4 or higher. Biome options: (DESERT, JUNGLE, PLAINS, SAVANNA, SNOW, SWAMP, TAIGA), profession options: (ARMORER, BUTCHER, CARTOGRAPHER, CLERIC, FARMER, FISHERMAN, FLETCHER, LEATHERWORKER, LIBRARIAN, MASON, NITWIT, NONE, SHEPHERD, TOOLSMITH, WEAPONSMITH)
 
 \* Valid dye colors: (BLACK, BLUE, BROWN, CYAN, GRAY, GREEN, LIGHT_BLUE, LIGHT_GRAY [SILVER if <1.13], LIME, MAGENTA, ORANGE, PINK, PURPLE, RED, WHITE, YELLOW)
+
 \*\* Valid blocks/items: [link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 
 With that out of the way, here's how you put it together:
