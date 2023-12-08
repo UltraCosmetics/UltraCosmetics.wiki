@@ -1,6 +1,6 @@
 | Particle Effect | Permission | Image |
 | --------------- | ---------- | ----- |
-| Snow Cloud | `ultracosmetics.particleeffects.snowcloud` | ![Snow Cloud](images/effects/javaw_AjdElM6rKq.gif) |
+| Snow Cloud | `ultracosmetics.particleeffects.snowclou` | ![Snow Cloud](images/effects/javaw_AjdElM6rKq.gif) |
 | Blood Helix | `ultracosmetics.particleeffects.bloodhelix` | ![Blood Helix](images/effects/javaw_bYlfnJiE92.gif) |
 | Frost Lord | `ultracosmetics.particleeffects.frostlord` | ![Frost Lord](images/effects/javaw_2QwOjFw5g0.gif) |
 | Flame Rings | `ultracosmetics.particleeffects.flamerings` | ![Flame Rings](images/effects/javaw_GpWzf0JHhj.gif) |
