@@ -11,6 +11,9 @@
 ## Q: What are the permissions?
 **A:** The most up-to-date list can be found in the UC plugin folder on your server, but you can also check the [wiki page](https://github.com/datatags/UltraCosmetics/wiki/Permissions).
 
+## Q: How do I disable the items that fly out of pets (like particles)?
+**A:** In the `config.yml`, set `Pets-Drop-Items: false`
+
 ## Q: How do I add/remove the ender chest from everyone's hotbars?
 **A:** In `config.yml`, under the `Menu-Item` section, set `Enabled` to `true` (or `false` if you want to disable it), and restart the server. Then you can use `/uc menu` to open the UltraCosmetics main menu.
 
