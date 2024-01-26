@@ -14,9 +14,11 @@ If you're looking to properly run UC on a specific MC version, this table will t
 
 ## Supported Databases
 
-| Database | Support |
-| -------- | ------- |
-| MariaDB 10.5 | Yes |
-| MySQL 5.7 | Yes |
-| MySQL 8 | Yes |
-| Other | **?** |
+| Database | MC 1.12.2 and under | MC 1.13+ |
+| -------- | ------------------- | -------- |
+| MariaDB 10+ | Yes | Yes |
+| MySQL Server 5.7 | Yes | Yes |
+| MySQL Server 8+ | **NO**<sup>1</sup> | Yes |
+| Other | **?** | **?** |
+
+<sup>1</sup> This is a limitation of the outdated SQL driver included with Spigot (and derivatives) at this version. In order to fix this, UC would have to include its own SQL driver, which is unlikely to happen for such a niche configuration.
