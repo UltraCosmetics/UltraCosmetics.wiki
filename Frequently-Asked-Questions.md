@@ -14,6 +14,9 @@
 ## Q: How do I disable the items that fly out of pets (like particles)?
 **A:** In the `config.yml`, set `Pets-Drop-Items: false`
 
+## Q: Why does my balance go negative when purchasing keys?
+**A:** If you're using Essentials as your economy, you probably have overdraft enabled and have the permission `essentials.eco.loan` set. To prevent this, set `min-money: 0` in the Essentials config or revoke that permission. If you're not using Essentials as an economy, check the config of your economy provider for a similar option.
+
 ## Q: How do I add/remove the ender chest from everyone's hotbars?
 **A:** In `config.yml`, under the `Menu-Item` section, set `Enabled` to `true` (or `false` if you want to disable it), and restart the server. Then you can use `/uc menu` to open the UltraCosmetics main menu.
 
