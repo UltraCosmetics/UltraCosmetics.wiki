@@ -10,7 +10,7 @@
 - [Q: How can I get help/report bugs/request features?](#q-how-can-i-get-helpreport-bugsrequest-features)
 
 ## Q: The plugin doesn't start. Why?
-**A:** Ensure you're using a [[supported configuration|https://github.com/datatags/UltraCosmetics/wiki/Supported-Configurations]]. Also check that there are no errors in the console. If you can't resolve the errors yourself, please drop into the [Discord server](https://discord.gg/PgSXZT37JV).
+**A:** Ensure you're using a [[supported configuration|Supported-Configurations]]. Also check that there are no errors in the console. If you can't resolve the errors yourself, please drop into the [Discord server](https://discord.gg/PgSXZT37JV).
 
 ## Q: What are the permissions?
 **A:** The most up-to-date list can be found in the UC plugin folder on your server, but you can also check the [[wiki page|Permissions]].
