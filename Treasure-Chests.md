@@ -1,7 +1,7 @@
 # Treasure Chests!
 For people who don't know what Treasure Chests are, it's a system similar to CS:GO cases. You get random things by buying a key and opening a Chest.
 
-In version 2.0, Treasure Chests can work without the [Ammo System](https://github.com/datatags/UltraCosmetics/wiki/Ammo-System) or [Vault](http://bit.ly/VaultPlugin).
+In version 2.0, Treasure Chests can work without the [[Ammo System|Ammo-System]] or [Vault](http://bit.ly/VaultPlugin).
 Below is more information about Treasure Chests, how to use them, and how to customize them.
 
 # Configuration
@@ -19,7 +19,7 @@ What loot options are available for Treasure Chests?
 
 You can change the chance of each loot, if a message should broadcast or not, and for some loot (e.g. ammo), you can specify a maximum amount can be earned. Under each cosmetic item further down in the configuration, you can choose whether it can be found in Treasure Chests or not (`Can-Be-Found-In-Treasure-Chests`).
 
-Money Loot requires [Vault](http://bit.ly/VaultPlugin) and an economy plugin that supports Vault (such as EssentialsX). Ammo Loot requires the [Ammo System](https://github.com/datatags/UltraCosmetics/wiki/Ammo-System) to be enabled. If the requirements for one of the loot options isn't followed, it will simply be disabled. The rest will still work.
+Money Loot requires [Vault](http://bit.ly/VaultPlugin) and an economy plugin that supports Vault (such as EssentialsX). Ammo Loot requires the [[Ammo System|Ammo-System]] to be enabled. If the requirements for one of the loot options isn't followed, it will simply be disabled. The rest will still work.
 
 If you'd like to change how many rewards are given per key, you can set `TreasureChests.Count` in the config. Minimum is 1, max is 4 (or 12 for large chests, see below.)
 
