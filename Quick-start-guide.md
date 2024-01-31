@@ -4,18 +4,18 @@ To use some features of the plugin, you'll need to install other plugins. If you
 > **A modern permissions plugin (such as [LuckPerms](https://www.spigotmc.org/resources/28140/)) is highly recommended**
 
 > **[Vault](https://bit.ly/VaultPlugin) (with an economy plugin that supports it), Treasury, PEconomy, or [PlayerPoints](https://www.spigotmc.org/resources/playerpoints.80745/) is required for:**
-  - Money Loot from [Treasure Chests](https://github.com/datatags/UltraCosmetics/wiki/Treasure-Chests).
-  - The [Ammo System](https://github.com/datatags/UltraCosmetics/wiki/Ammo-System).  
-  - The money option with [Pet Renaming](https://github.com/datatags/UltraCosmetics/wiki/Pet-Renaming).
+  - Money Loot from [[Treasure Chests|Treasure-Chests]].
+  - The [[Ammo System|Ammo-System]].  
+  - The money option with [[Pet Renaming|Pet-Renaming]].
 > **[Lib's Disguises](https://www.spigotmc.org/resources/81/) and consequently [ProtocolLib](https://www.spigotmc.org/resources/1997/) are required for:**
-  - [Morphs](https://github.com/datatags/UltraCosmetics/wiki/Morphs)
+  - [[Morphs|Morphs]]
 
 ## Setup
 
 After running UltraCosmetics for the first time, configuration files will be generated that you can edit. (Hint: when talking about configs, the key `X.Y` means the configuration option `Y` found in the section `X`.) Here are the most important settings to check out when installing the plugin:
 
 - `Treasure-Chests.Key-Price`: how much it should cost to buy treasure chests through the GUI. Set to -1 to prevent purchasing, meaning they can only be obtained with `/uc give key`
-- `Menu-Item.Enabled`: Set this to true if you want players to receive an unmovable ender chest in their hotbar which they can use to equip gadgets. When this is not enabled, players can still use `/uc menu main` to open the menu, if they have [permission](https://github.com/datatags/UltraCosmetics/wiki/Permissions).
+- `Menu-Item.Enabled`: Set this to true if you want players to receive an unmovable ender chest in their hotbar which they can use to equip gadgets. When this is not enabled, players can still use `/uc menu main` to open the menu, if they have [[permission|Permissions]].
 - `Enabled-Worlds`: a list of worlds where cosmetics (and the menu item) should be enabled. Defaults to `*` which is all worlds.
 
 ## Testing
