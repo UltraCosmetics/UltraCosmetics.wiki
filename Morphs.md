@@ -1,4 +1,4 @@
-As said in the [Quick Start Guide](https://github.com/datatags/UltraCosmetics/wiki/Quick-start-guide), if you want to enable the morphs, you need to install ProtocolLib and Lib's Disguises!
+As said in the [[Quick Start Guide|Quick-start-guide]], if you want to enable the morphs, you need to install ProtocolLib and Lib's Disguises!
 ## ProtocolLib: 
 https://www.spigotmc.org/resources/protocollib.1997/
 ## Lib's Disguises for each supported MC version of UltraCosmetics:
