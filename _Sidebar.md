@@ -1,5 +1,5 @@
 **Home**  
-[Welcome](https://github.com/datatags/UltraCosmetics/wiki)  
+[Welcome](https://github.com/UltraCosmetics/UltraCosmetics/wiki)  
 [[Quick-start guide|Quick-start-guide]]  
 [[Frequently Asked Questions|Frequently-Asked-Questions]]
 ***
