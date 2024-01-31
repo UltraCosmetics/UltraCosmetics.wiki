@@ -10,10 +10,10 @@
 - [Q: How can I get help/report bugs/request features?](#q-how-can-i-get-helpreport-bugsrequest-features)
 
 ## Q: The plugin doesn't start. Why?
-**A:** Ensure you're using a [supported configuration](https://github.com/datatags/UltraCosmetics/wiki/Supported-Configurations). Also check that there are no errors in the console. If you can't resolve the errors yourself, please drop into the [Discord server](https://discord.gg/PgSXZT37JV).
+**A:** Ensure you're using a [[supported configuration|https://github.com/datatags/UltraCosmetics/wiki/Supported-Configurations]]. Also check that there are no errors in the console. If you can't resolve the errors yourself, please drop into the [Discord server](https://discord.gg/PgSXZT37JV).
 
 ## Q: What are the permissions?
-**A:** The most up-to-date list can be found in the UC plugin folder on your server, but you can also check the [wiki page](https://github.com/datatags/UltraCosmetics/wiki/Permissions).
+**A:** The most up-to-date list can be found in the UC plugin folder on your server, but you can also check the [[wiki page|Permissions]].
 
 ## Q: How do I disable the items that fly out of pets (like particles)?
 **A:** In the `config.yml`, set `Pets-Drop-Items: false`
@@ -31,4 +31,4 @@
 **A:** Set the config options at the path `TreasureChest.Location` (X, Y, Z, World)
 
 ## Q: How can I get help/report bugs/request features?
-**A:** For requesting features, use the [Issues](https://github.com/datatags/UltraCosmetics/issues) tab. For support or bug reports, join the [UC Discord server](https://discord.gg/PgSXZT37JV). Asking in the #english channel will likely get you the fastest support, but there are also French and Spanish support channels.
+**A:** For requesting features, use the [Issues](https://github.com/UltraCosmetics/UltraCosmetics/issues) tab. For support or bug reports, join the [UC Discord server](https://discord.gg/PgSXZT37JV). Asking in the #english channel will likely get you the fastest support, but there are also French and Spanish support channels.
