@@ -12,4 +12,4 @@ The animation will be played as:
 `1 -> 2 -> 3 -> 4 -> 5 -> 4 -> 3 -> 2 -> 1`  
 Each frame/image lasts for 1 second (20 ticks), and the animation will repeat after completion.  
 
-Questions? [Open an issue](https://github.com/datatags/UltraCosmetics/issues/new/choose) or join the [UltraCosmetics Support Discord Server](https://discord.gg/PgSXZT37JV).
+Questions? [Open an issue](https://github.com/UltraCosmetics/UltraCosmetics/issues/new/choose) or join the [UltraCosmetics Support Discord Server](https://discord.gg/PgSXZT37JV).
