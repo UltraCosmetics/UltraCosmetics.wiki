@@ -1,0 +1,1 @@
+If you'd like to try out UC's cosmetics for yourself, we now have a demo server! Check it out at `mc.ultracosmetics.net`
