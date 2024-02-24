@@ -22,6 +22,7 @@
 [[WorldGuard Integration|WorldGuard-integration]]  
 ***
 **Cosmetics** (WIP)  
+[[Demo Server|Demo-Server]]  
 [[Pets|Pets]]  
 [[Gadgets|Gadgets]]  
 [[Particle Effects|Particle-Effects]]  
