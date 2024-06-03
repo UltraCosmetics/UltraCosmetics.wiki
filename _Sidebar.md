@@ -22,7 +22,6 @@
 [[WorldGuard Integration|WorldGuard-integration]]  
 ***
 **Cosmetics** (WIP)  
-[[Demo Server|Demo-Server]]  
 [[Pets|Pets]]  
 [[Gadgets|Gadgets]]  
 [[Particle Effects|Particle-Effects]]  
@@ -34,6 +33,7 @@
 ***
 **Misc.**  
 [[Supported Configurations|Supported-Configurations]]  
+[[Demo Server|Demo-Server]]  
 [[Translations|Translations]]  
 [[Development Builds|Development-Builds]]  
 [[Servers Using UC|Servers-using-UC]]  
