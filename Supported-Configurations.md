@@ -9,8 +9,9 @@ If you're looking to properly run UC on a specific MC version, this table will t
 
 | MC version | UC version |
 | ---------- | ---------- |
-| 1.8.8 - latest (except 1.19.0) | **[Latest](https://www.spigotmc.org/resources/10905/)** |
+| 1.17.1 - latest (except 1.19.0) | **[Latest](https://www.spigotmc.org/resources/10905/)** |
 | 1.19.0 | [2.7](https://www.spigotmc.org/resources/10905/download?version=455012) |
+| 1.8.8 - 1.16.5 | [3.5](https://www.spigotmc.org/resources/10905/download?version=541683) |
 
 ## Available features
 
@@ -18,10 +19,11 @@ The set of UC features available to you depends on what version of UC you're usi
 
 | Feature | Minecraft version | Last UC version to support |
 | ------- | ----------------- | -------------------------- |
-| Pets | 1.8.8-1.12.2 | [2.9.4](https://www.spigotmc.org/resources/1-8-8-1-20-4-ultra-cosmetics-opensource-free.10905/download?version=482629) |
-| Pets | 1.13+ | [**Latest**](https://www.spigotmc.org/resources/1-8-8-1-20-4-ultra-cosmetics-opensource-free.10905/) |
+| Pets | 1.8.8 - 1.12.2 | [2.9.4](https://www.spigotmc.org/resources/10905/download?version=482629) |
+| Pets | 1.13 - 1.16.5 | [3.5](https://www.spigotmc.org/resources/10905/download?version=541683) |
+| Pets | 1.17.1 - latest | [**Latest**](https://www.spigotmc.org/resources/10905/) |
 | Slime/spider mounts | \<various\> | \<various\> |
-| Slime/spider mounts | 1.19.4 + 1.20.4 | [**Latest**](https://www.spigotmc.org/resources/1-8-8-1-20-4-ultra-cosmetics-opensource-free.10905/) |
+| Slime/spider mounts | 1.19.4 + 1.20.4 | [**Latest**](https://www.spigotmc.org/resources/10905/) |
 
 ## Supported Databases
 
