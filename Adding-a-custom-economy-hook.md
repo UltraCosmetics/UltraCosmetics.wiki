@@ -22,8 +22,34 @@ dependencies {
 ```
 
 ## Maven
+```
+<repositories>
+    <!-- Add the JitPack repository -->
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
 
-TODO
+<dependencies>
+    <!-- If you need any of UC's APIs that use adventure, you'll need to depend on the shaded jar. -->
+    <dependency>
+        <groupId>com.github.UltraCosmetics</groupId>
+        <artifactId>UltraCosmetics</artifactId>
+        <version>3.7-RELEASE</version>
+        <classifier>shadow</classifier>
+        <scope>provided</scope>
+    </dependency>
+    
+    <!-- If you're only depending on UC for the economy API, you can use a regular dependency. -->
+    <dependency>
+        <groupId>com.github.UltraCosmetics</groupId>
+        <artifactId>UltraCosmetics</artifactId>
+        <version>3.7-RELEASE</version>
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
+```
 
 # Implementing `EconomyHook`
 
