@@ -13,5 +13,5 @@ e.g.: `mc.myserver.com (1.9.4)`
 - play.democraft.fr (1.18.2+) (French Server - Crossplay)
 - play.actinium-networks.site (1.19.4)
 - mc.orbitalservers.gg (1.7 - 1.20.x) (Australian)
-- play.koalaservers.net (1.21.x (Australian Server)
+- play.koalaservers.net (1.21.x) (Australian Server)
 - playfuni.net (1.8 - 1.20.x) (Taiwan Server)
