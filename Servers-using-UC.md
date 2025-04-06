@@ -16,3 +16,4 @@ e.g.: `mc.myserver.com (1.9.4)`
 - mc.orbitalservers.gg (1.7 - 1.20.x) (Australian)
 - play.koalaservers.net (1.21.x) (Australian Server)
 - playfuni.net (1.8 - 1.20.x) (Taiwan Server)
+- nordics.world (1.8 - 1.21)
