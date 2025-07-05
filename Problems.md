@@ -60,3 +60,9 @@ WorldGuard was not enabled when UC tried to hook into it. This could be caused b
 In UC v3.0, SQL support was almost completely rewritten and has different settings now. Tables produced by UC 2.x cannot be read by UC 3.x. You can convert your SQL data from UC 2.x to UC 3.x by using `/uc migrate flatfile` on UC 2.x, then upgrading to 3.x, then running `/uc migrate sql`.
 
 **Resolution**: After double-checking your SQL settings, remove the line `Legacy: true` from the `MySQL` block.
+
+# MobChip Error
+
+UltraCosmetics uses [MobChipLite](https://github.com/datatags/MobChipLite) to manage pet AI, and each version of UltraCosmetics includes a version of MobChipLite inside it.
+
+If you're seeing this error, it means that the version of MobChipLite included in this version of UltraCosmetics doesn't support the version of Minecraft your server is running. Make sure you're running the latest version of Spigot/Paper/etc and the latest version of UltraCosmetics.
