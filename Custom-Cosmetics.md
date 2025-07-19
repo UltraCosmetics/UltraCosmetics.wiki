@@ -21,6 +21,16 @@ Hats: # Base config section in custom_cosmetics.yml
         url: 74d1e08b0bb7e9f590af27758125bbed1778ac6cef729aedfcb9613e9911ae75
 ```
 
+Alternatively, instead of using a skull, you can use a block with optional custom model data. Here's an example with custom model data:
+
+```yaml
+CarvedPumpkinBlock:
+    # 'type' should be the material name of the hat. If not present (like in the above example,) 'PLAYER_HEAD' is assumed.
+    type: CARVED_PUMPKIN
+    # 'custom-model-data' should be the custom model data of the hat. If not present, 0 is assumed.
+    custom-model-data: 10
+```
+
 That's it! Once you restart/reload UC, it'll generate messages for it in your messages file, so you can customize as needed.
 
 ## Emotes
@@ -48,25 +58,25 @@ The available properties for pets are `type`, `item`, and `customization`. `type
 Finally, the `customization` parameter depends on what pet type you're customizing:
 
 - **Axolotl**: specify a color, options are (BLUE, CYAN, GOLD, LUCY, WILD)
+- **Cat**: style, options are (ALL_BLACK, BLACK, BRITISH_SHORTHAIR, CALICO, JELLIE, PERSIAN, RAGDOLL, RED, SIAMESE, TABBY, WHITE)
 - **Creeper**: charged, options are (true)
-- **Wolf**: collar color, options are any valid dye color\*
 - **Enderman**: held item, options are any valid block\*\*
 - **Fox**: fox type, options are (RED, SNOW)
 - **Frog**: frog type (controls color) options are (COLD, TEMPERATE, WARM)
 - **Goat**: left horn, right horn, and screaming, (true/false separated by ':') for example a screaming goat with no horns would be "false,false,true"
 - **Horse**: color and style, separated by ':'. Options for color are (BLACK, BROWN, CHESTNUT, CREAMY, DARK_BROWN, GRAY, WHITE), options for style are (BLACK_DOTS, NONE, WHITE, WHITE_DOTS, WHITEFIELD)
 - **Iron Golem**: held item, options are any item\*\* with optional custom model data separated by ':'
-- **Cat**: style, options are (ALL_BLACK, BLACK, BRITISH_SHORTHAIR, CALICO, JELLIE, PERSIAN, RAGDOLL, RED, SIAMESE, TABBY, WHITE)
 - **Llama**: color and optionally carpet, separated by ':', color options are (BROWN, CREAMY, GRAY, WHITE) and carpet options are technically any valid block\*\*, but carpets are standard.
 - **Mooshroom**: variant, options are (BROWN, RED)
 - **Panda**: personality, options are (AGGRESSIVE, BROWN, LAZY, NORMAL, PLAYFUL, WEAK, WORRIED)
 - **Parrot**: color, options are (BLUE, CYAN, GRAY, GREEN, RED)
 - **Sheep**: color, options are any valid dye color\*.
 - **Slime**: size, options are any number 1 to 127. (4 is the largest that spawns naturally.)
-- **Snowman**: sheared (no pumpkin), options are (true). Not supported on 1.8.8.
-- **Villager**: biome and profession, separated by ':'. Only suppored on 1.14.4 or higher. Biome options: (DESERT, JUNGLE, PLAINS, SAVANNA, SNOW, SWAMP, TAIGA), profession options: (ARMORER, BUTCHER, CARTOGRAPHER, CLERIC, FARMER, FISHERMAN, FLETCHER, LEATHERWORKER, LIBRARIAN, MASON, NITWIT, NONE, SHEPHERD, TOOLSMITH, WEAPONSMITH)
+- **Snowman**: sheared (no pumpkin), options are (true).
+- **Villager**: biome and profession, separated by ':'. Biome options: (DESERT, JUNGLE, PLAINS, SAVANNA, SNOW, SWAMP, TAIGA), profession options: (ARMORER, BUTCHER, CARTOGRAPHER, CLERIC, FARMER, FISHERMAN, FLETCHER, LEATHERWORKER, LIBRARIAN, MASON, NITWIT, NONE, SHEPHERD, TOOLSMITH, WEAPONSMITH)
+- **Wolf**: collar color* and variant, separated by ':'. Options for variant are ASHEN, BLACK, CHESTNUT, PALE, RUSTY, SNOWY, SPOTTED, STRIPED, WOODS
 
-\* Valid dye colors: (BLACK, BLUE, BROWN, CYAN, GRAY, GREEN, LIGHT_BLUE, LIGHT_GRAY [SILVER if <1.13], LIME, MAGENTA, ORANGE, PINK, PURPLE, RED, WHITE, YELLOW)
+\* Valid dye colors: (BLACK, BLUE, BROWN, CYAN, GRAY, GREEN, LIGHT_BLUE, LIGHT_GRAY, LIME, MAGENTA, ORANGE, PINK, PURPLE, RED, WHITE, YELLOW)
 
 \*\* Valid blocks/items: [link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 
@@ -78,3 +88,35 @@ Pets: # Base config section in custom_cosmetics.yml
         item: AXOLOTL_BUCKET # The pet's item
         customization: BLUE # Whatever customization you want from the above list
 ```
+
+## Suits
+
+Start with the internal name of the cosmetic. The same rules apply.
+Then, add a section for Helmet, Chestplate, Leggings, and Boots (all are required.)
+
+The sections should be filled out according to XItemStack format: https://github.com/CryptoMorin/XSeries/wiki/XItemStack
+
+For example, this is an example of an enchanted netherite suit but with a dark gray leather chestplate:
+```yaml
+Netherite: # Choose an internal name
+    Helmet: # Should appear exactly like this
+        # 'material' should be the material name of the helmet.
+        material: NETHERITE_HELMET
+        # 'enchants' should be a list of enchantments in the format "enchantment: level"
+        enchants:
+        - PROTECTION: 4
+    Chestplate:
+        material: LEATHER_CHESTPLATE
+        # 'color' should be a list of RGB values, like '31, 31, 31' for dark gray
+        color: 31, 31, 31
+    Leggings:
+        material: NETHERITE_LEGGINGS
+        enchants:
+        - PROTECTION: 4
+    Boots:
+        material: NETHERITE_BOOTS
+        enchants:
+        - PROTECTION: 4
+```
+
+Once the suit is loaded, you will be able to change the display name and description in the messages file.
