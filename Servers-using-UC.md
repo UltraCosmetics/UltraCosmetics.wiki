@@ -4,6 +4,7 @@ Pattern: `IP (Version)`
 e.g.: `mc.myserver.com (1.9.4)`
 
 ### Servers:
+- mc.gameoverse.com (1.21.8)
 - play.nextlevelmc.org (1.8 - 1.21)
 - nexous.de (1.20.x) (German Server)
 - play.atownyserver.com (1.18.1)
