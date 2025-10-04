@@ -17,3 +17,4 @@ e.g.: `mc.myserver.com (1.9.4)`
 - play.koalaservers.net (1.21.x) (Australian Server)
 - playfuni.net (1.8 - 1.20.x) (Taiwan Server)
 - nordics.world (1.8 - 1.21)
+- play.hypenetwork.fr (1.16 - 1.21) (French Server)
