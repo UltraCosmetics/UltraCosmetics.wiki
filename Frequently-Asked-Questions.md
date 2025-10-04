@@ -51,4 +51,4 @@
 ---
 
 ### Q: How can I get help/report bugs/request features?
-**A:** For requesting features, use the [Issues](https://github.com/UltraCosmetics/UltraCosmetics/issues) tab. For support or bug reports, join the [UC Discord server](https://discord.gg/PgSXZT37JV). Asking in the #english channel will likely get you the fastest support, but there are also French, Spanish, and Russian support channels.
+**A:** For requesting features, use the [Issues](https://github.com/UltraCosmetics/UltraCosmetics/issues) tab. For support or bug reports, join the [UtraCosmetics Discord server](https://discord.gg/PgSXZT37JV). Asking in the #english channel will likely get you the fastest support, but there are also French, Spanish, and Russian support channels.
