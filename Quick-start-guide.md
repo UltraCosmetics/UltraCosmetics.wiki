@@ -43,4 +43,4 @@ Make sure you correctly set `Permission-Add-Command` for your permissions plugin
 
 This message means gadgets are disabled for your account specifically. Run `/uc gadgets` to re-enable gadgets.
 
-If you're having an issue not covered here, or you have other questions, join the [UltraCosmetics Discord Server](https://discord.gg/PgSXZT37JV).
+If you're having an issue not covered here, or you have other questions, join the [UltraCosmetics Discord server](https://discord.gg/PgSXZT37JV).
