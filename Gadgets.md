@@ -1,1 +1,30 @@
-TODO
+### Gadgets
+
+- **Anti-Gravity** – Float into the air and defy gravity for a short time.
+- **Bat Blaster** – Fire a swarm of noisy bats at everyone around you.
+- **Black Hole** – Create a small black hole that pulls in nearby entities.
+- **Blizzard Blaster** – Blast icy snowballs that freeze or slow your targets.
+- **Chickenator** – Launch explosive chickens that scatter everywhere.
+- **Christmas Tree** – Summon a festive, glowing Christmas tree.
+- **Color Bomb** – Trigger a burst of colorful particles and effects.
+- **Disco Ball** – Spawn a disco ball that lights up the area with color and music.
+- **Ethereal Pearl** – Teleport with style using a glowing ender-pearl effect.
+- **Explosive Sheep** – Send out a color-changing sheep that explodes after a moment.
+- **Firework** – Launch fireworks into the sky for a bright display.
+- **Flesh Hook** – Throw a hook that pulls players or entities toward you.
+- **Freeze Cannon** – Fire freezing blasts that encase things in ice.
+- **Fun Gun** – Shoot random fun effects, sounds, and particles.
+- **Ghost Party** – Summon spooky ghosts to dance and float around you.
+- **Melon Thrower** – Throw bouncing or exploding melons.
+- **Paintball Gun** – Fire colorful paintballs that splatter on impact.
+- **Parachute** – Glide safely down from great heights.
+- **Party Popper** – Pop confetti and sounds to celebrate in style.
+- **Portal Gun** – Create two linked portals you can travel through.
+- **Quake Gun** – Fire a shockwave that shakes the ground.
+- **Rocket** – Launch a rocket that flies up and explodes in the sky.
+- **Smash Down** – Leap up and slam into the ground, creating a shockwave.
+- **Snowball** – Throw snowballs that knock back and sparkle.
+- **TNT** – Spawn TNT that explodes after a few seconds.
+- **Thor’s Hammer** – Throw a mighty hammer that calls down lightning.
+- **Trampoline** – Bounce high into the air on a portable trampoline.
+- **Tsunami** – Unleash a sweeping wave of water that rushes forward.
