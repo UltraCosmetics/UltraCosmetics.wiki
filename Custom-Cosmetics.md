@@ -12,23 +12,27 @@ Hats: # Base config section
 
 ## Hats
 
-Hats are simple, you just need the `textures.minecraft.net` URL of the hat. Some Minecraft heads sites will give you this directly, for example [minecraft-heads.com](https://minecraft-heads.com). You can find a texture URL from a player directly too, but it's a little more difficult. See [[here|Retrieve-a-player's-skin-texture-URL]] for how to do that.
+Hats are simple; all you have to do is define an item using [XItemStack](https://github.com/CryptoMorin/XSeries/wiki/XItemStack) to be the hat. Typically though, you'll probably want to use a player head.
 
-Once you have the texture URL, remove the last slash and everything before, so you end up with just the data at the end, like `74d1e08b0bb7e9f590af27758125bbed1778ac6cef729aedfcb9613e9911ae75`. Pick out an internal name for it, which should be alphanumeric only and 32 characters or less. (The display name can be customized separately.) Now you can assemble the hat section:
+To do that, set the `material` to `PLAYER_HEAD`, then set `skull` to the texture you want. UC typically uses the URL of the skull, but you can also use the base-64 encoded version, or the UUID or username of a player who has the skin you want. A good place to look is [minecraft-heads.com](https://minecraft-heads.com/custom-heads), which will show you the URL and base-64 encoding near the bottom of the page. Example of adding [this](https://minecraft-heads.com/custom-heads/head/124378-fire-in-a-bottle) skull:
+
 ```yaml
-Hats: # Base config section in custom_cosmetics.yml
-    Thinkofdeath: # Chosen name
-        url: 74d1e08b0bb7e9f590af27758125bbed1778ac6cef729aedfcb9613e9911ae75
+Hats:
+  FireInABottle:
+    material: PLAYER_SKULL
+    skull: 'http://textures.minecraft.net/texture/35bc44d30f98576ff6ca0a3ed25569db99317d379347a84408441736f23d6409'
 ```
 
-Alternatively, instead of using a skull, you can use a block with optional custom model data. Here's an example with custom model data:
+If you have a texture pack, you can also use custom model data or specify an item model directly. Here's an example with custom model data:
 
 ```yaml
-CarvedPumpkinBlock:
-    # 'type' should be the material name of the hat. If not present (like in the above example,) 'PLAYER_HEAD' is assumed.
-    type: CARVED_PUMPKIN
-    # 'custom-model-data' should be the custom model data of the hat. If not present, 0 is assumed.
-    custom-model-data: 10
+Hats:
+  TexturePackPumpkin:
+    material: CARVED_PUMPKIN
+    # 'custom-model-data' here supports the new 1.20.6 custom model data options as well as the legacy version
+    custom-model-data:
+      strings:
+      - awesome_hat
 ```
 
 That's it! Once you restart/reload UC, it'll generate messages for it in your messages file, so you can customize as needed.
@@ -94,7 +98,7 @@ Pets: # Base config section in custom_cosmetics.yml
 Start with the internal name of the cosmetic. The same rules apply.
 Then, add a section for Helmet, Chestplate, Leggings, and Boots (all are required.)
 
-The sections should be filled out according to XItemStack format: https://github.com/CryptoMorin/XSeries/wiki/XItemStack
+Like with custom hats, the sections should be filled out according to XItemStack format: https://github.com/CryptoMorin/XSeries/wiki/XItemStack
 
 For example, this is an example of an enchanted netherite suit but with a dark gray leather chestplate:
 ```yaml
