@@ -1,5 +1,5 @@
 ## Supported Server Software
-Any Spigot-based server software should run UC. [Paper](https://papermc.io/downloads/paper) is highly recommended.
+Any Spigot-based server software should run UC. [Paper](https://papermc.io/downloads/paper) is recommended, but you may experience issues with Paper's experimental builds.
 
 Any "Forge with Bukkit merging software" like Mohist may work with UC, but you will likely experience some issues that cannot be fixed in UC itself.
 
@@ -23,7 +23,7 @@ The set of UC features available to you depends on what version of UC you're usi
 | Pets | 1.13 - 1.16.5 | [3.5](https://www.spigotmc.org/resources/10905/download?version=541683) |
 | Pets | 1.17.1 - latest | [**Latest**](https://www.spigotmc.org/resources/10905/) |
 | Slime/spider mounts | \<various\> | \<various\> |
-| Slime/spider mounts | 1.19.4 + 1.20.4 | [**Latest**](https://www.spigotmc.org/resources/10905/) |
+| Slime/spider mounts | last two major versions | [**Latest**](https://www.spigotmc.org/resources/10905/) |
 
 ## Supported Databases
 
